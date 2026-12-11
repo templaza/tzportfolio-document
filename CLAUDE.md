@@ -1,7 +1,7 @@
 # TZ Portfolio Document – notes for Claude
 
 The official documentation of **TZ Portfolio** (Joomla portfolio component `com_tz_portfolio` by TemPlaza),
-built with **Docusaurus 3** and published to GitHub Pages (https://templaza.github.io/tzportfolio-document).
+built with **Docusaurus 3** and published to GitHub Pages at https://docs.tzportfolio.com.
 Every push to `main` is built and deployed by `.github/workflows/deploy.yml`.
 The source code of TZ Portfolio is at https://github.com/templaza/tz_portfolio — check it before documenting an option.
 

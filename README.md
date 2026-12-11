@@ -4,7 +4,7 @@ Welcome to the official documentation repository for **TZ Portfolio** — the ad
 
 This site is built with [Docusaurus](https://docusaurus.io/) and helps site builders, designers and developers install TZ Portfolio, manage portfolio content, extend it with Add-ons, design it with Styles & Layouts, and build their own extensions.
 
-🌐 **Live Documentation**: [https://templaza.github.io/tzportfolio-document](https://templaza.github.io/tzportfolio-document)
+🌐 **Live Documentation**: [https://docs.tzportfolio.com](https://docs.tzportfolio.com)
 
 ## ✨ Features
 
@@ -23,7 +23,7 @@ npm install
 npm start
 ```
 
-Then open your browser at http://localhost:3000/tzportfolio-document/
+Then open your browser at http://localhost:3000
 
 To check a production build (this also catches broken links):
 
@@ -47,7 +47,7 @@ npm run serve
 `.github/workflows/deploy.yml` builds the site and publishes it to GitHub Pages on every push to `main`.
 In the repository settings, set **Settings → Pages → Build and deployment → Source** to **GitHub Actions** once.
 
-To use a custom domain (e.g. `docs.tzportfolio.com`): add a `static/CNAME` file with the domain, set `url` to `https://docs.tzportfolio.com` and `baseUrl` to `/` in `docusaurus.config.js`, and update `static/robots.txt`.
+The site is served on the custom domain **docs.tzportfolio.com** (DNS: `CNAME docs → templaza.github.io`). The domain is kept in `static/CNAME`, `url` in `docusaurus.config.js` and `static/robots.txt`.
 
 ## 📚 Contributing
 

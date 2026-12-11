@@ -17,10 +17,9 @@ const config = {
     v4: true,
   },
 
-  // Production URL. When a custom domain (e.g. docs.tzportfolio.com) is set up,
-  // change `url` to it, set `baseUrl` to '/', and add a static/CNAME file.
-  url: 'https://templaza.github.io',
-  baseUrl: '/tzportfolio-document/',
+  // Production URL (custom domain, see static/CNAME)
+  url: 'https://docs.tzportfolio.com',
+  baseUrl: '/',
 
   organizationName: 'templaza',
   projectName: 'tzportfolio-document',

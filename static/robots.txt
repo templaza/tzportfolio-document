@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
-Sitemap: https://templaza.github.io/tzportfolio-document/sitemap.xml
-Sitemap: https://templaza.github.io/tzportfolio-document/sitemap.xml.gz
+Sitemap: https://docs.tzportfolio.com/sitemap.xml
+Sitemap: https://docs.tzportfolio.com/sitemap.xml.gz
