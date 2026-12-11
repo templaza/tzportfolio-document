@@ -1,0 +1,9 @@
+{
+  "label": "Add-ons",
+  "position": 6,
+  "link": {
+    "type": "generated-index",
+    "slug": "/category/add-ons",
+    "description": "Add-ons extend TZ Portfolio with new media types, content blocks, extra field types and more. Install only what you need."
+  }
+}

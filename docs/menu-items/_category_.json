@@ -1,0 +1,9 @@
+{
+  "label": "Menu Items",
+  "position": 5,
+  "link": {
+    "type": "generated-index",
+    "slug": "/category/menu-items",
+    "description": "The front-end views TZ Portfolio provides and how to show them with Joomla menu items."
+  }
+}

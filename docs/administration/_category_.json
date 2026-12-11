@@ -1,0 +1,9 @@
+{
+  "label": "Administration",
+  "position": 3,
+  "link": {
+    "type": "generated-index",
+    "slug": "/category/administration",
+    "description": "Everything you manage in Components \u2192 TZ Portfolio: the Dashboard, Articles, Categories, Featured Articles, Tags, ACL and the global Options."
+  }
+}

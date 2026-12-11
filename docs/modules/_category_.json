@@ -1,0 +1,9 @@
+{
+  "label": "Modules",
+  "position": 8,
+  "link": {
+    "type": "generated-index",
+    "slug": "/category/modules",
+    "description": "Site modules bundled with TZ Portfolio for showing portfolio content anywhere on your website."
+  }
+}

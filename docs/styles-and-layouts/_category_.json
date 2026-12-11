@@ -1,0 +1,9 @@
+{
+  "label": "Styles & Layouts",
+  "position": 7,
+  "link": {
+    "type": "generated-index",
+    "slug": "/category/styles-and-layouts",
+    "description": "Styles control the look of your portfolio. Layouts are configurations of a Style, arranged with the drag & drop Layout Builder and assigned to menus, categories or articles."
+  }
+}

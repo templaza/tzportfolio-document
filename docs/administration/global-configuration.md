@@ -1,0 +1,77 @@
+---
+sidebar_position: 7
+---
+
+# Global Configuration
+
+Click **Options** in the toolbar of any TZ Portfolio screen to open the global configuration. Most of these values can be overridden in each menu item; leave a menu item option on *Use Global* to inherit the value set here.
+
+## General
+
+**General**
+
+| Option | Default | Description |
+| --- | --- | --- |
+| **Token Key** | — | Your TZ Portfolio Pro token key, used to activate Pro and to download Pro add-ons and styles. |
+| **Article Limit** | 10 | Number of articles per page/load in listings. |
+| **Introtext Limit** | — | Limits the length of the intro text shown in listings. Empty = no limit. |
+| **Use Filter First Letter** | No | Show an A–Z filter above the listing. |
+| **First Letter Text** | a,b,…,z | The letters shown in the first-letter filter, comma separated. Change it for other alphabets. |
+| **Article Listing Columns** | — | Split articles into this many columns in the Search, Date, Tag and User article lists. |
+| **Enable Lazyload** | No | Load images only when they scroll into view. |
+
+**Pagination** – **Show Limit Box**, **Pagination** (*Hide / Show / Auto*), **Pagination Results**.
+
+**Ordering** – **Category Order**, **Article Order** (most recent, oldest, title, author, hits, ordering, **Priority Order**, **Priority Reverse Order**…), **Date for Ordering** (created, modified, published) and **Field Group Order**.
+
+**Feed** – **Show Feed Link** and **For each feed item show** (intro text or full text).
+
+## Portfolio
+
+Options for the Portfolio (listing) view.
+
+| Option | Default | Description |
+| --- | --- | --- |
+| **Choose Layout Pagination** | Ajax Button | *Default* (classic pagination), **Ajax Button** ("load more") or **Ajax Infinite Scroll**. |
+| **Show Filter** | Show | Show filter buttons above the grid. |
+| **Show All Filters** | No | Show both the tag and the category filters at the top of the page. |
+| **Filter Type** | Categories | Filter by *Categories* or *Tags*. |
+| **Filter Secondary Category** | Yes | Include secondary categories in the category filter. |
+| **Filter Order** | — | *Auto*, *Ascending* or *Descending* order of filter buttons. |
+| **Show Sort** | Hide | Show a sort selector. |
+| **Sort Fields Filter** | — | Which fields visitors can sort by: *Date*, *Hits*, *Title*. |
+| **Enable masonry** | Yes | Arrange items of different heights as a masonry grid. |
+| **Masonry Layout** | Pack | *Pack* or *Next* placement algorithm. |
+| **Show "No more items loaded"** / **Edit text** | Hide | Message shown when there is nothing more to load. |
+| **Column Width** | 360 | Target width (px) of one grid column. |
+| **Remember Recent Article** | Yes | Reserved for styles that remember the last article a visitor opened. The System style does not use it. |
+| **Show Category Title / Image / Description In Portfolio View** | No | Show category information above the grid. |
+
+**Tag Articles Listings** – **Show Tag Title** and **Choose Menu** (the menu item used to build tag links; *Auto* finds one).
+
+**User Articles Listings** – **Choose Menu For User**, the menu item used for author pages.
+
+## Date Articles Listings
+
+Show/hide and link switches for the [Date Articles](../menu-items/date-articles.md) view: title, intro, category, parent category, author, create/modify/publish dates, read more, hits, tags, print, email and the field's image.
+
+## Search
+
+Options for the [Search](../menu-items/search.md) view: show intro, **Show Category** filter, **Parent Cat. ID** and **Show Parent Root**, **Include Subcategories**, **Show Group Field Title**, and the information shown in results (author, dates, read more, hits, tags, **Show Media Box**, icons, print, email).
+
+## Categories
+
+Options for the [Categories](../menu-items/categories.md) view: **Top Level Category Description**, **Category Image**, **Subcategory Levels**, **Empty Categories**, **Subcategories Descriptions** and **# Articles in Category**.
+
+## Advanced Options
+
+| Option | Default | Description |
+| --- | --- | --- |
+| **Enable UIKit** | Yes | Load the UIkit framework used by TZ Portfolio layouts. Disable only if your template already loads UIkit 3. |
+| **UIKit Loading** | CDN | Load UIkit from a CDN or from local files. |
+
+**Router** – controls the SEF URLs. See [SEF URLs](../miscellaneous/sef-urls.md) for every option.
+
+## Permissions
+
+Global permissions for every user group. See [ACL](./acl.md).

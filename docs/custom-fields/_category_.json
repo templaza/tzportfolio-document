@@ -1,0 +1,9 @@
+{
+  "label": "Custom Fields",
+  "position": 4,
+  "link": {
+    "type": "generated-index",
+    "slug": "/category/custom-fields",
+    "description": "Add your own structured data to portfolio items with Field Groups and Fields, and let visitors search by them."
+  }
+}

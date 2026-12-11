@@ -1,0 +1,9 @@
+{
+  "label": "Developer Guide",
+  "position": 9,
+  "link": {
+    "type": "generated-index",
+    "slug": "/category/developer-guide",
+    "description": "For developers: how TZ Portfolio is built, the add-on event system, and how to create your own Add-ons and Styles or override layouts."
+  }
+}
