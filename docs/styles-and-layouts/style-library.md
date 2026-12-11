@@ -6,7 +6,7 @@ sidebar_position: 5
 
 TemPlaza and partners publish ready-made styles for many kinds of portfolios. Install them from **TZ Portfolio → Extensions** or **Styles → Install / Update** — each installs with a Layout and presets that reproduce its demo.
 
-:::info Joomla 6 upgrade in progress
+:::info[Joomla 6 upgrade in progress]
 The TZ Portfolio v4 core is fully compatible with Joomla 6. Styles from the library are being upgraded for v4 and released progressively. The online installer only lists styles compatible with your installed version.
 :::
 

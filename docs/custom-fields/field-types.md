@@ -70,6 +70,6 @@ Several choices shown as checkboxes.
 | --- | --- |
 | **Number Columns** | Arrange the checkboxes in columns, or *No Column* (inline). |
 
-## Options with images
+## Field image
 
-For Dropdown List, Multiple Select, Radio and Checkboxes, each option in **Option field values** can carry an image. With **Show Field's Image** enabled (category or menu options), the option's image is displayed on the front-end — useful for icons such as *Wi-Fi*, *Parking* or software logos.
+Each field (of any type) can have an **Image** — for example an icon for *Client* or *Location*. Enable **Show Image** in the field's options (and **Show Field's Image** in the category or menu item options) to display it next to the value.

@@ -8,14 +8,16 @@ A **Layout** is a configuration of a [Style](./styles.md): its options, its arti
 
 ## The Layouts list
 
-- The **Default** column shows the default Layout (★). Click the star of another Layout, or select it and click **Default**, to change it.
+![Style Management: Layouts](/img/styles-and-layouts/layouts-list.png)
+
+- The **Default** column shows the default Layout (★). Click the star of another Layout, or select it and click **Default**, to change it. **Assigned** shows whether the Layout is assigned to menus, categories or articles.
 - **Edit** opens a Layout.
-- **Duplicate** copies a Layout — the quickest way to create a variation.
-- **Delete** removes a Layout. Make another Layout the default before deleting the current default one.
+- To copy a Layout, open it and click **Save as Copy** — the quickest way to create a variation.
+- The delete button removes the selected Layouts (in 4.1.2 its label is shown untranslated as *styles delete*). Make another Layout the default before deleting the current default one.
 
 ## Editing a Layout
 
-The edit screen has a details area and five tabs.
+The edit screen (**Styles Management: Edit Layout**) has a details area, five tabs and an **Options** panel on the right. Its toolbar has **Save**, **Save & Close**, **Save as Copy** and **Close**.
 
 ### Details
 
@@ -23,10 +25,10 @@ The edit screen has a details area and five tabs.
 - **Style** – the style it belongs to (read-only).
 - **Default** – make it the default Layout.
 - **Options** – depend on the style. Common ones are:
-  - **Layout** – the sub-layout folder of the style to use, if the style provides several (e.g. *default*, *classic*, *media-bottom*).
-  - **Use Single Layout Builder** – arrange the article page with the Layout Builder.
+  - **Layout** (*Choose layout display*) – the sub-layout folder of the style to use, if the style provides several (e.g. *default*, *classic*, *media-bottom*). Leave empty for the default.
+  - **Use Single Layout Builder** – arrange the article page with the Layout Builder (default *Yes*).
   - **Date Format** – PHP date format used for dates, default `l, d F Y H:i`.
-  - Style-specific options such as colors, fonts or hover effects.
+  - **Load Style** (System style) and style-specific options such as colors, fonts or hover effects.
 
 ### Tabs
 
@@ -58,6 +60,6 @@ TZ Portfolio picks the Layout for a page in this order — the first one found w
 
 If the chosen Layout's style is disabled or uninstalled, the default Layout is used.
 
-:::tip Different designs on one site
+:::tip[Different designs on one site]
 Create one Layout per design, then assign each to the menu item or the categories it belongs to. For example: a *Masonry* Layout for the *Photography* menu, and a *Case Study* Layout assigned to the *Web Design* category so those articles get a long-form page.
 :::

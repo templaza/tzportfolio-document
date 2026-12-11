@@ -8,6 +8,8 @@ A **preset** is a saved Layout configuration — options and Layout Builder stru
 
 Open a Layout and go to the **Preset** tab.
 
+![The Preset tab of a Layout without presets](/img/styles-and-layouts/layout-presets.png)
+
 ## Load a preset
 
 Click **Load Preset** on a preset card. *Warning: your current configuration will be lost* — the Layout's options and builder are replaced with the preset. **Live Preview** (when available) opens the style's demo.
@@ -23,7 +25,7 @@ Fill in the preset fields and save the Layout:
 ## Share presets
 
 - **Download this Preset** exports a preset file so you can move it to another site.
-- **Upload Preset** → **Upload File** → **Start Upload** imports a preset file.
+- **Upload Preset** imports a preset file.
 
 ## Remove a preset
 

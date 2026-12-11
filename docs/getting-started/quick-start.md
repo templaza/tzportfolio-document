@@ -33,8 +33,9 @@ See [Custom Fields](../custom-fields/fields.md) for all options.
    - **Secondary Category(ies)**: optional, e.g. *Branding*
    - **Group Field**: *Project Details*
    - **Media Type**: *Image*
+   **Media Type** is required: choose *No Media* for items without media.
 4. Open the **Image** sub-tab and upload an image (or choose one from the Media Manager). Add a **Caption** if you like.
-5. Open the **Fields** sub-tab and fill in *Client*.
+5. Click **Save**. The **Fields** sub-tab lists the fields of the article's Field Group after the article has been saved once; open it, expand **Project Details** and fill in *Client*.
 6. Add some **Tags**, then **Save & New**. Create 5–10 items across your categories so the filter has something to show.
 
 ## Step 4 – Create a Portfolio menu item
@@ -48,10 +49,14 @@ See [Custom Fields](../custom-fields/fields.md) for all options.
 
 You now have a responsive, masonry portfolio grid with category filters and an Ajax **Load more** button. Clicking an item opens the **Single Article** view.
 
+![The Portfolio view with category filters (Cassiopeia template)](/img/getting-started/fe-portfolio.png)
+
+![The Single Article view of the same item](/img/getting-started/fe-article.png)
+
 ## Step 5 – Arrange the article page
 
 1. Go to **TZ Portfolio → Layouts** and open the default Layout (★).
-2. In the **Layout** tab, drag rows and columns to arrange the article page: e.g. *Media* in a full-width row, then *Title*, *Created Date* and *Category* in a row of three columns, then *Fields* and *Fulltext* side by side.
+2. In the **Layout** tab, drag rows and columns to arrange the article page. The default Layout already contains rows for *Media*, *Title*, *Information*, *Extra Fields*, *Introtext*, *Fulltext*, *Tags*, *Author Info* and *Related Articles* — try moving *Extra Fields* next to *Fulltext*.
 3. Click **Save** and reload the article on the front-end.
 
 See the [Layout Builder](../styles-and-layouts/layout-builder.md) for details.

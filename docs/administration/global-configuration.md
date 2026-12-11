@@ -6,7 +6,11 @@ sidebar_position: 7
 
 Click **Options** in the toolbar of any TZ Portfolio screen to open the global configuration. Most of these values can be overridden in each menu item; leave a menu item option on *Use Global* to inherit the value set here.
 
+The configuration has the tabs **General**, **Portfolio**, **Date Articles Listings**, **Search**, **Categories**, **Advanced Options** and **Permissions**.
+
 ## General
+
+![Options – General](/img/administration/options-general.png)
 
 **General**
 
@@ -29,6 +33,8 @@ Click **Options** in the toolbar of any TZ Portfolio screen to open the global c
 ## Portfolio
 
 Options for the Portfolio (listing) view.
+
+![Options – Portfolio](/img/administration/options-portfolio.png)
 
 | Option | Default | Description |
 | --- | --- | --- |
@@ -67,8 +73,10 @@ Options for the [Categories](../menu-items/categories.md) view: **Top Level Cate
 
 | Option | Default | Description |
 | --- | --- | --- |
-| **Enable UIKit** | Yes | Load the UIkit framework used by TZ Portfolio layouts. Disable only if your template already loads UIkit 3. |
-| **UIKit Loading** | CDN | Load UIkit from a CDN or from local files. |
+| **Enable UIKit** | Yes | Load the UIkit framework used by TZ Portfolio layouts. Disable only if your template already loads UIkit 3. Without UIkit the Portfolio grid and filters are not styled. |
+| **UIKit Loading** | CDN | Load UIkit from a CDN (jsDelivr) or from local files in `media/com_tz_portfolio`. Choose *Local* if visitors or your server cannot reach the CDN, or to avoid third-party requests. |
+
+![Options – Advanced Options](/img/administration/options-advanced.png)
 
 **Router** – controls the SEF URLs. See [SEF URLs](../miscellaneous/sef-urls.md) for every option.
 

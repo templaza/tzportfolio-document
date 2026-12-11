@@ -8,9 +8,15 @@ TZ Portfolio has its own category tree, separate from Joomla's article categorie
 
 ## Category list
 
+![The Categories list](/img/administration/categories-list.png)
+
 Create, edit, change the status of, check-in, trash and **Batch** process categories just like in Joomla. **Rebuild** repairs the category tree if it gets out of order, and you can drag categories to reorder them inside the same parent.
 
 ## Editing a category
+
+The edit screen has the tabs **Details**, **Metadata** and **Permissions**, and collapsible panels on the right: **Publishing**, **Article View Options In Category Listings**, **Article View Options** and the options added by add-ons (for example **Image Addon Options**).
+
+![Editing a category](/img/administration/category-edit.png)
 
 ### Details
 
@@ -32,7 +38,7 @@ Create, edit, change the status of, check-in, trash and **Batch** process catego
   - **About Author Options** – **Show About Author** and the author's **Gender**, **Email**, **Url** and **Description** (data from the [Profile add-on](../add-ons/user-profile.md)).
   - **Related Article** – **Related Article By** (*Category* or *Tag*), **Limit Related** (default 5), **Related Heading** and **Related Order**.
 
-:::tip Where display options live
+:::tip[Where display options live]
 TZ Portfolio stores article display options on **categories** (and lets each article override them), so one site can have categories that look completely different. Use **Inherit parameter options from category** to keep many categories in sync.
 :::
 

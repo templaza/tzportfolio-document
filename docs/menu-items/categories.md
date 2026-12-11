@@ -11,6 +11,8 @@ Two menu item types list TZ Portfolio categories:
 
 Clicking a category opens its articles in the Portfolio view.
 
+![List All Categories with article counters](/img/menu-items/fe-categories.png)
+
 ## Settings
 
 | Option | Description |

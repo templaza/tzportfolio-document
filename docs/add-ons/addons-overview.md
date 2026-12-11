@@ -19,11 +19,13 @@ Add-ons extend TZ Portfolio. Each add-on is a small package that plugs into the 
 
 Go to **Components → TZ Portfolio → Addons**.
 
-- The list shows every installed add-on with its **group**, **status**, **access**, **version** and **author**. Core add-ons are marked as **Protected** and cannot be uninstalled.
+- The list shows every installed add-on with its **type** (group), **element**, **access**, **version**, **date** and **author**. Protected add-ons (shown with a lock, e.g. *Media Type - Image*) cannot be uninstalled.
+
+![The Addons Manager](/img/add-ons/addons-list.png)
 - **Install / Update** opens the online catalogue and manual upload (see [Extensions](../administration/extensions.md)).
 - **Enable / Disable** – a disabled add-on is ignored everywhere.
 - **Uninstall** – removes an add-on and its files.
-- **Edit** (click the title) – set the add-on's **Status**, **Access**, **Ordering** and its **Options**. These options are the global defaults for the add-on; many of them can be overridden per category, per article or per menu item.
+- **Edit** (click the title) – set the add-on's **Status** and **Access** and its options. These options are the global defaults for the add-on; many of them can be overridden per category, per article or per menu item.
 - **Data Manager** – some add-ons manage their own data (for example a form builder's submissions). If so, a **Data Manager** link is shown in the list.
 
 ## Add-on options in categories, articles and menu items

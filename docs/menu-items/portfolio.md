@@ -6,6 +6,8 @@ sidebar_position: 2
 
 The **Portfolio** menu item is the heart of TZ Portfolio: it displays articles from one or more categories as a responsive grid with Ajax filters, sorting and loading.
 
+![A Portfolio page filtered by the Branding category](/img/menu-items/fe-portfolio-filtered.png)
+
 ## Settings
 
 ### Details tab
@@ -13,7 +15,11 @@ The **Portfolio** menu item is the heart of TZ Portfolio: it displays articles f
 - **Choose a Category** – one or more categories. Leave empty to show articles from all categories.
 - **TZ Portfolio Layout** – the [Layout](../styles-and-layouts/layouts.md) for this page.
 
+![The Details tab of a Portfolio menu item](/img/menu-items/menu-portfolio.png)
+
 ### Basic Options
+
+![The Basic Options tab of a Portfolio menu item](/img/menu-items/menu-portfolio-basic.png)
 
 | Option | Description |
 | --- | --- |

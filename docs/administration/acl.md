@@ -37,6 +37,8 @@ Open **Options → Permissions** (or **ACL → Component**). Besides the standar
 - **Style** and **Layout** (template)
 - **Extension** – permission to **Upload & Install** extensions.
 
+![The ACL Manager](/img/administration/acl.png)
+
 Open a section to set its rules for each user group. Individual items (a category, an article, a field group, a field, an add-on) can also have their own **Permissions** tab that overrides the section defaults.
 
 ## Typical setups

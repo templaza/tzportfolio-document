@@ -6,16 +6,16 @@ sidebar_position: 3
 
 The **Layout Builder** arranges the parts of the article page with drag and drop. You find it in the **Layout** tab of each [Layout](./layouts.md). The builder is used when **Use Single Layout Builder** is *Yes* in the Layout options; otherwise the screen shows *Layout Builder is currently disabled!* and the style's own template is used.
 
+![The Layout Builder of the default Layout](/img/styles-and-layouts/layout-builder.png)
+
 ## Rows and columns
 
-The page is built from **rows**. Each row contains **columns** on a 12-unit grid, and each column shows one **block** of the article.
+The page is built from **rows**. Each row contains **columns** on a 12-unit grid, and each column shows one **block** of the article. The default Layout of the System style starts with these rows: *Media*, *Title* (Title + Icons), *Information* (Created Date, Vote, Author, Category, Hits, Published Date, Modified Date), *Extra Fields*, *Introtext*, *Fulltext*, *Tags*, *Author Info* and *Related Articles*.
 
-- **Add new row** – adds a row at the end (or inside a column, for nested layouts).
-- **Add new column** – adds a column to a row.
-- **Move this row** / **Move column** – drag the handle to reorder.
-- **Toggle this row** – collapse a row in the builder to save space.
-- **Delete row** / **Remove column** – remove an element.
-- Click the gear icon to open **Row settings** or **Column settings**.
+The buttons **Large**, **Medium**, **Small** and **Extra small** next to the heading *Position & Responsive Configuration* switch the screen size you are editing, so column widths can differ per device.
+
+Each row has a selector for its container — **None**, **Fixed Width** or **Full Width** — and these tools: **Move this row**, **Toggle this row**, **Row settings** (gear), **Add new row**, **Add new column** and **Delete row**. Each column has **Column settings** (gear), **Add new row** (a nested row inside the column), **Remove column** and **Move column**.
+
 
 ## Blocks
 
@@ -43,6 +43,10 @@ A block is only output when it has content and when its *Show …* option is ena
 
 ## Column settings
 
+The **Column settings** box has two tabs, **Basic** and **Responsive**. Click **Apply** to keep your changes.
+
+![Column settings](/img/styles-and-layouts/layout-column-settings.png)
+
 | Setting | Description |
 | --- | --- |
 | **Type** | The block shown in this column. |
@@ -52,10 +56,12 @@ A block is only output when it has content and when its *Show …* option is ena
 
 ## Row settings
 
+![Row settings](/img/styles-and-layouts/layout-row-settings.png)
+
 | Setting | Description |
 | --- | --- |
 | **Name** | A label to recognise the row in the builder. |
-| **Background**, **Text**, **Link**, **Link hover** | Colors of the row. |
+| **Background**, **Text**, **Link**, **Link hover** | Colors of the row (RGBA color pickers). |
 | **Margin**, **Padding** | Spacing around and inside the row. |
 | **Custom Class** | Extra CSS classes for the row. |
 | **Responsive** | Show or hide the row per screen size. |

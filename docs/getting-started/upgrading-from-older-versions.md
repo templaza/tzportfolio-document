@@ -21,7 +21,7 @@ TZ Portfolio has a long history: **TZ Portfolio** (v1–v2, Joomla 2.5/3), **TZ 
 5. Clear the Joomla cache and the compiled style CSS (**System → Clear Cache**), then check your portfolio pages.
 6. When everything works, continue to Joomla 6 the same way.
 
-:::tip Template overrides
+:::tip[Template overrides]
 If your Joomla template contains overrides in `templates/<your-template>/html/com_tz_portfolio/`, compare them with the new layout files after upgrading. Old overrides written for Joomla 3 often use removed `J*` classes and must be updated. See [Overriding Layouts](../developer-guide/overriding-layouts.md).
 :::
 

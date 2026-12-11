@@ -8,42 +8,49 @@ Articles are your portfolio items. Manage them in **Components → TZ Portfolio 
 
 ## The Articles list
 
+![The Articles list](/img/administration/articles-list.png)
+
 The list works like Joomla's own article manager: search, filter by status, category, **secondary category**, **media type**, **field group**, level, access, author and language, sort by any column (including **Priority**), and use the toolbar to create **New** articles or, under **Actions**, **Publish / Unpublish**, **Feature / Unfeature**, **Check-in** and **Trash** them. **Options** opens the [global configuration](./global-configuration.md). Drag the handle in the first column to change the ordering.
 
 ## Editing an article
 
-The edit screen has three main tabs: **Details**, **Associations** (multilingual sites only) and **Permissions**.
+The edit screen has the tabs **Details**, **Permissions** and, on multilingual sites with associations enabled, **Associations**. A column of collapsible panels on the right holds **Publishing**, **Project Link Information**, **Article View Options In Category Listings**, **Article View Options** and **Metadata**.
 
-### Details tab – left side
+![Editing an article](/img/administration/article-edit.png)
+
+### Details tab – main fields
 
 - **Title** and **Alias**.
 - **Tags** – choose existing TZ Portfolio tags or type new ones.
 - A row of sub-tabs:
   - **Content** – the article text. Use the editor's *Read More* button to split it into **Introtext** (used in listings) and **Fulltext**.
   - **Media type tab** (e.g. **Image**) – appears for each enabled media type add-on. Only the media type selected in **Media Type** is shown on the front-end.
-  - **Fields** – the custom fields of the selected **Group Field** (and the fields assigned to the article's categories).
+  - **Fields** – the custom fields of the article's Field Group, grouped in a collapsible panel per group. The tab is filled after the article has been **saved once**, because the fields depend on the saved category and group.
   - **Add-on tabs** – content add-ons can add their own tabs, e.g. an accordion editor or a form.
 
-### Details tab – right side
+![The Image tab of the article form](/img/administration/article-image-tab.png)
+
+![The Fields tab, with the fields of the Project Details group](/img/administration/article-fields-tab.png)
+
+### Details tab – settings
 
 | Field | Description |
 | --- | --- |
 | **Status** | Published, Unpublished, Archived or Trashed. |
 | **Main Category** | The primary category, used for the URL and breadcrumbs. Required. |
 | **Secondary Category(ies)** | Extra categories. The article also appears in their listings and filters (if **Filter Secondary Category** is enabled). |
-| **Group Field** | The Field Group whose fields you fill in for this article. Leave empty to use the group assigned to the category. |
-| **Media Type** | The media add-on used for this article, or *No Media*. |
-| **Style** | A Layout to use for this article instead of the one assigned by menu/category or the default. |
+| **Group Field** | The Field Group whose fields you fill in for this article. The default, *Inherit from category*, uses the groups of the article's categories. |
+| **Media Type** | Required. The media add-on used for this article (e.g. *Image*), or *No Media*. |
+| **Style** | A Layout to use for this article instead of the default (*- Use Default -*). |
 | **Featured** | Show the article in Featured Articles. |
 | **Priority** | A number used when a listing is ordered by **Priority Order** or **Priority Reverse Order** (see **Article Order** in the options). |
 | **Access** and **Language** | Standard Joomla access level and content language. |
 
-Below the main fields you find the standard publishing data (**Created**, **Created by**, **Created by Alias**, **Start / Finish Publishing**, **Modified**, **Revision**, **Hits**) and the metadata (**Meta Description**, **Keywords**, **Robots**, **Author**, **Content Rights**, **External Reference**, **Browser Page Title**).
+In the **Publishing** panel you find the standard publishing data (**Created**, **Created by**, **Created by Alias**, **Start / Finish Publishing**, **Modified**, **Revision**, **Hits**) and in **Metadata** the metadata (**Meta Description**, **Keywords**, **Robots**, **Author**, **Content Rights**, **External Reference**, **Browser Page Title**).
 
 ### Options
 
 - **Project Link Information** – **Project Link** and **Project Link Title**, shown as a button on the article page when the *Project Link* block is placed in the Layout.
-- **Links A, B, C** – up to three extra URLs with link text and target window.
 - **Article View Options** – override the category's display settings for this article only, including **Related Article** settings (**Related Article By** category or tag, **Limit Related**, **Related Heading**, **Related Order**).
 
 ## Approving front-end submissions

@@ -27,7 +27,11 @@ Open **Addons → Image** to set the global options.
 | **Image Maximum Size (in MB)** | 10 | Maximum upload size. 0 = no limit (the server limit still applies). |
 | **Image File Types** | bmp, gif, jpg, jpeg, png | Allowed extensions. |
 | **Image Legal MIME Types** | image/jpeg, image/gif, image/png, image/bmp | Allowed MIME types. |
-| **Image Size** | XSmall 100, Small 200, Medium 400, Large 600, XLarge 900 | The resized copies to create. Each size has a **title**, a **width** in pixels and a **file name prefix** (`xs`, `s`, `m`, `l`, `xl`). Add, remove or change sizes to fit your design. |
+| **Image Size** | XSmall 100, Small 200, Medium 400, Large 600, XLarge 900 | The resized copies to create. Each size has a **Title**, a **Width** in pixels and a **Prefix** (`xs`, `s`, `m`, `l`, `xl`). Edit a row, or fill in Title / Width / Prefix and click **Update**; **Reset** restores the defaults. |
+
+Images are stored in `images/tz_portfolio/`. Each size is saved with its prefix as a suffix — for example `my-project-12_m.jpg` for *Medium* and `my-project-12_o.jpg` for the original.
+
+![Image add-on options](/img/add-ons/addon-image.png)
 
 :::warning
 Sizes are created when an image is saved. After changing **Image Size**, re-save existing articles (or use a batch tool) so the new sizes exist for old images.
