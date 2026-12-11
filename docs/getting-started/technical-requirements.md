@@ -18,6 +18,10 @@ TZ Portfolio v4 runs on any server that meets the requirements of the Joomla ver
 The minimum PHP and database versions are also those required by Joomla 5 and 6 themselves. Always check the [Joomla technical requirements](https://manual.joomla.org/docs/next/get-started/technical-requirements/) for the exact version you install.
 :::
 
+:::caution[TZ Portfolio 4.1.2 and PHP versions below 8.4]
+The library bundle shipped with TZ Portfolio **4.1.2** contains a package that declares PHP **8.4.1** as its minimum. On PHP 8.1–8.3 the front-end pages stop with *Composer detected issues in your platform*. Use PHP 8.4 or newer with 4.1.2, or update to a TZ Portfolio release that fixes the bundle. See [Troubleshooting](../miscellaneous/troubleshooting.md#front-end-pages-are-blank-or-show-only-the-portfolio-without-the-template).
+:::
+
 ## PHP extensions and settings
 
 The installer checks these settings and warns you if something is missing:

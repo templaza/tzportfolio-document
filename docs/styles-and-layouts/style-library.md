@@ -4,25 +4,30 @@ sidebar_position: 5
 
 # Style Library
 
-TemPlaza and partners publish ready-made styles for many kinds of portfolios. Install them from **TZ Portfolio → Extensions** or **Styles → Install / Update** — each installs with a Layout and presets that reproduce its demo.
+TemPlaza and partners publish ready-made styles for many kinds of portfolios. Browse and install them from **TZ Portfolio → Styles → Install / Update** — each installs with a Layout and presets that reproduce its demo.
 
-:::info Joomla 6 upgrade in progress
+:::info[Joomla 6 upgrade in progress]
 The TZ Portfolio v4 core is fully compatible with Joomla 6. Styles from the library are being upgraded for v4 and released progressively. The online installer only lists styles compatible with your installed version.
 :::
 
-| Style | Best for |
+![The online style catalogue in Styles → Install / Update](/img/styles-and-layouts/style-catalogue.png)
+
+| Style | Description |
 | --- | --- |
-| **Reyla** | Creative agency and studio portfolios. |
-| **Arum** | Clean grid portfolios. |
-| **Maya** | Personal portfolios. |
-| **Selena** | Blog-like portfolios with several article layouts (default, classic, media-bottom). |
-| **Gaia** | Image galleries with lightbox. |
-| **Art Gallery** | Artwork galleries with lightbox. |
-| **Amuda**, **Folio**, **Simple**, **Vani**, **Zalta** | Minimal, general-purpose portfolios. |
-| **Besley** | Portfolios with hover effects; hover and text colors are set in the Layout. |
-| **Profiler** | Personal profile / résumé style. |
-| **Keira** | Musicians and bands (Default, Album and Video layouts). |
-| **Oraz** | Music portfolios; requires the Music add-on. |
+| **Amuda** | Clean, flat style for photography websites. Free. |
+| **Art Gallery** | Style for art gallery websites, for artists and photographers. |
+| **Arum** | Very simple, clean style for an elegant photography portfolio. |
+| **Besley** | Clean look with a lightbox overview, for galleries, photo pages or showcases. |
+| **Folio** | Predefined styling for portfolios, showcases and project work, with the PhotoSwipe lightbox. |
+| **Gaia** | Image gallery style with lightbox. |
+| **Keira** | For musicians, artists and bands; shows albums in a lightbox. Needs the Music add-on for playlists. |
+| **Maya** | Classic style with lightbox; uses the project link to send visitors to an external website. |
+| **Oraz** | For musicians, artists and bands; shows albums in a lightbox. Needs the Music add-on for playlists. |
+| **Reyla** | Simple style with lightbox; uses the project link to send visitors to an external website. |
+| **Selena** | Clean, flat style for creative websites, with title positions and landscape/portrait display. |
+| **Simple** | Clean, simple look for galleries, photo pages or showcases. |
+| **Vani** | Clean, flat grid style with title positions and landscape/portrait display. |
+| **Zalta** | Flat, clean portfolio style with lightbox for Image, Gallery and Video media. |
 
 ## Setting up a library style
 

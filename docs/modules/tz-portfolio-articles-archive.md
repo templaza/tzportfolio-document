@@ -2,7 +2,7 @@
 sidebar_position: 5
 ---
 
-# TZ Portfolio Articles Archive
+# TZ Portfolio Archived Articles
 
 **mod_tz_portfolio_articles_archive** shows a list of calendar months that contain **archived** articles. The list builds itself automatically when you set articles' status to *Archived*; each month links to the [Date Articles](../menu-items/date-articles.md) view.
 

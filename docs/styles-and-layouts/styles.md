@@ -21,11 +21,13 @@ You install a **Style** once; you can then create any number of **Layouts** from
 
 Go to **Components → TZ Portfolio → Styles**.
 
+![Style Management](/img/styles-and-layouts/styles-list.png)
+
 - **Install / Update** – install a style from the online catalogue or upload a package (see [Extensions](../administration/extensions.md)).
 - **Enable / Disable** – a disabled style can't be used by any Layout.
 - **Uninstall** – removes the style. The **System** style is protected.
 
-Installing a style automatically creates a Layout for it, usually with ready-made [presets](./presets.md).
+Installing a style automatically creates a Layout for it (for the System style: *system - Default*). Library styles usually also come with ready-made [presets](./presets.md).
 
 ## The System style
 

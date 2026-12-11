@@ -6,6 +6,8 @@ sidebar_position: 2
 
 **Fields** (also called *extra fields*) store structured data on articles. Manage them in **Components → TZ Portfolio → Fields**.
 
+![The Fields list](/img/custom-fields/fields-list.png)
+
 ## Creating a field
 
 1. Click **New**.
@@ -16,7 +18,7 @@ sidebar_position: 2
 | **Title** | The label shown to editors and visitors. |
 | **Fields Group** | The [Field Group(s)](./field-groups.md) the field belongs to (required). Select several groups to reuse one field in them. |
 | **Type** | The field type, provided by an *extrafields* add-on — see [Field Types](./field-types.md). |
-| **Option field values** | For types with options (dropdown, multiple select, radio, checkboxes): add one row per option with its text, value and optional image. |
+| **Option field values** | For types with options (dropdown, multiple select, radio, checkboxes): click **Add an option** for each choice and fill in **Text** and **Value**. Tick **Default** to pre-select an option, drag the **Sort** handle to reorder and use **Remove** to delete one. |
 | **Image** | An optional icon/image for the field, shown when **Show Field's Image** is enabled. |
 | **Description** | Help text for the field. |
 | **Status**, **Access** | Published state and who can see the field. |
@@ -29,11 +31,15 @@ sidebar_position: 2
 | **Details View** | Yes | Show the field on the Single Article page. |
 | **Advanced Search** | No | Make the field searchable in the [Search](../menu-items/search.md) view and the [Filter module](../modules/tz-portfolio-filter.md). |
 
-4. In **Basic** options:
+4. In the **Options** panel:
    - **Required** – the field must be filled in when saving an article.
+   - **Show Title**, **Show Label**, **Show Image** – what is displayed with the value on the front-end.
    - **Enable Search Link** – turn the value into a link to search results for that value, so visitors can click *Client: ACME* to see all ACME projects.
-   - Type-specific options appear here too (e.g. regex validation for *Text*).
+   - Type-specific options appear in the **Parameters** panel (e.g. regex validation for *Text*).
 5. The **Preview** panel shows how the field input looks.
+
+   ![Editing a Checkboxes field with its options](/img/custom-fields/field-edit.png)
+
 6. **Save & Close**.
 
 ## Displaying fields

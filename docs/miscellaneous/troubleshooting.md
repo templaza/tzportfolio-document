@@ -4,6 +4,25 @@ sidebar_position: 3
 
 # Troubleshooting & FAQ
 
+### Front-end pages are blank or show only the portfolio without the template
+
+If TZ Portfolio pages show unstyled content without your template (no header, menu or footer) and the server error log contains *Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.4.1"*, your site runs TZ Portfolio **4.1.2** on PHP 8.1–8.3. That release bundles a library version that requires PHP 8.4.
+
+- Switch the site to **PHP 8.4** or newer in your hosting panel, or
+- update TZ Portfolio as soon as a release with a fixed library bundle is available.
+
+### Values of some custom fields are not saved
+
+In TZ Portfolio **4.1.2**, when an article has two or more fields of the **same type** (for example two *Text* fields), only the value of one of them is saved. Until a fixed release is available, use different field types where possible (e.g. *Textarea* for the second text field). {/* TODO: remove this entry once the fix in ExtraFieldsFrontHelper::getExtraField() is released. */}
+
+### The Portfolio filter shows only "All"
+
+Open **Options** in any TZ Portfolio screen and click **Save** once. Until the global options have been saved, some defaults are not applied.
+
+### The Portfolio grid is not styled (one long column)
+
+The grid, filters and cards use **UIkit**. Check **Options → Advanced Options**: **Enable UIKit** must be *Yes*. If UIkit is loaded from the CDN and the CDN is blocked (firewall, privacy extension, offline intranet), set **UIKit Loading** to *Local*.
+
 ### The portfolio page is empty
 
 - Check that the articles are **published**, their **Start Publishing** date is in the past and their **Access** level allows the visitor.

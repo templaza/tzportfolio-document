@@ -11,6 +11,8 @@ TZ Portfolio tags are managed in **Components → TZ Portfolio → Tags**. They 
 - Create tags here with **Title**, **Alias**, **Status** and **Description**, or create them on the fly by typing in the **Tags** field of an article.
 - **Articles Assignment** in the tag form lets you attach the tag to many articles at once.
 
+![The Tags list](/img/administration/tags-list.png)
+
 ## Where tags are used
 
 - **Filtering** – set **Filter Type** to *Tags* in the global options or the Portfolio menu item to show tag buttons instead of category buttons.

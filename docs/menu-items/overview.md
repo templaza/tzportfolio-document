@@ -6,6 +6,8 @@ sidebar_position: 1
 
 Front-end pages of TZ Portfolio are created with Joomla menu items. Go to **Menus → (your menu) → Add New Menu Item**, click **Select** next to **Menu Item Type** and open **TZ Portfolio**.
 
+![TZ Portfolio menu item types](/img/menu-items/menu-item-types.png)
+
 | Menu item type | Shows | Page |
 | --- | --- | --- |
 | **Portfolio** | Articles from one or more categories as a filterable grid | [Portfolio](./portfolio.md) |
