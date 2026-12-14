@@ -21,7 +21,7 @@ Open **Options** in any TZ Portfolio screen and click **Save** once. Until the g
 
 ### The Portfolio grid is not styled (one long column)
 
-The grid, filters and cards use **UIkit**. Check **Options → Advanced Options**: **Enable UIKit** must be *Yes*. If UIkit is loaded from the CDN and the CDN is blocked (firewall, privacy extension, offline intranet), set **UIKit Loading** to *Local*.
+The grid, filters and cards use the TZ Portfolio layout layer (`media/com_tz_portfolio/css/grid.min.css` and `js/tp-portfolio.min.js`). View the source of the page and check that both files are loaded. If they are missing, check that your template outputs the Web Asset Manager styles and scripts, and temporarily disable CSS/JS optimisation plugins. Template overrides of the Portfolio view made for TZ Portfolio 4 or TZ Portfolio+ may still use UIkit classes (`uk-*`): update them to the `tp-*` classes (see [Overriding Layouts](../developer-guide/overriding-layouts.md#markup-and-css-classes)).
 
 ### The portfolio page is empty
 
@@ -35,13 +35,13 @@ The grid, filters and cards use **UIkit**. Check **Options → Advanced Options*
 - In the category or menu item options, **Show Image** must be enabled for listings.
 - If you changed **Image Size** in the Image add-on, re-save older articles so the new sizes are generated.
 - Make sure PHP's **GD** extension is installed and `images/tz_portfolio` is writable.
+- After a migration from TZ Portfolio+, the images are in `images/com_tz_portfolio`. If the report says a folder could not be copied, copy `images/tz_portfolio_plus` to `images/com_tz_portfolio` yourself. See [Migrating from TZ Portfolio+](../getting-started/migrating-from-tz-portfolio-plus.md).
 
 ### The design looks broken after an update
 
 - Clear the Joomla cache (**System → Clear Cache**) and your browser cache.
 - Delete `media/com_tz_portfolio/css/style/` so the style CSS is recompiled on the next page load.
 - Check your template overrides in `templates/<template>/html/com_tz_portfolio/` against the new files (see [Overriding Layouts](../developer-guide/overriding-layouts.md)).
-- If your template already loads UIkit, set **Options → Advanced Options → Enable UIKit** to *No*.
 
 ### Filters or "load more" don't work
 

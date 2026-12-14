@@ -4,30 +4,45 @@ sidebar_position: 5
 
 # Upgrading from Older Versions
 
-TZ Portfolio has a long history: **TZ Portfolio** (v1–v2, Joomla 2.5/3), **TZ Portfolio+** (Joomla 3/4) and now **TZ Portfolio v4** (Joomla 5/6). Version 4 is a rewrite on the modern Joomla architecture (namespaced classes, services, Web Asset Manager).
+TZ Portfolio has a long history: **TZ Portfolio** (v1–v2, Joomla 2.5/3), **TZ Portfolio+** (Joomla 3/4), **TZ Portfolio 4** and now **TZ Portfolio 5** (Joomla 5/6). Since version 4, TZ Portfolio is a rewrite on the modern Joomla architecture (namespaced classes, services, Web Asset Manager).
 
 ## Before you start
 
 1. **Back up** the full site (files and database), e.g. with Akeeba Backup.
 2. Work on a **staging copy** first.
-3. Make a list of the add-ons and styles you use — each must be available in a v4-compatible version. Check [Add-on Library](../add-ons/addon-library.md) and [Style Library](../styles-and-layouts/style-library.md).
+3. Make a list of the add-ons and styles you use — each must be available in a version for TZ Portfolio 5. Check [Add-on Library](../add-ons/addon-library.md) and [Style Library](../styles-and-layouts/style-library.md).
 
-## Joomla 4 → Joomla 5/6 with TZ Portfolio
+## From TZ Portfolio+
 
-1. Update TZ Portfolio to the latest version available for your current Joomla version.
-2. Update Joomla to version 5 (with the *Behaviour - Backward Compatibility* plugin enabled during the transition).
-3. Install the latest **TZ Portfolio v4** package over the existing installation. The setup wizard upgrades the database tables.
-4. Update every add-on and style to its v4 version from **TZ Portfolio → Extensions**, or by uploading the packages in **Addons / Styles → Install / Update**.
-5. Clear the Joomla cache and the compiled style CSS (**System → Clear Cache**), then check your portfolio pages.
-6. When everything works, continue to Joomla 6 the same way.
+TZ Portfolio+ is a separate component. Install TZ Portfolio 5 next to it and copy your data with the **Migrate from TZ Portfolio+** screen. Follow [Migrating from TZ Portfolio+](./migrating-from-tz-portfolio-plus.md).
+
+## From TZ Portfolio 4
+
+TZ Portfolio 4 kept its data in the `#__tz_portfolio_plus_*` tables. TZ Portfolio 5 has its own `#__tz_portfolio_*` tables, so the data must be copied once after the update.
+
+1. Update Joomla to version 5 or 6.
+2. Install the **TZ Portfolio 5** package over the existing installation. Don't install the sample data in the setup wizard.
+3. Go to **Components → TZ Portfolio → Dashboard** and click **Migrate from TZ Portfolio+** in the notice. Then click **Migrate now**. Until you do, the TZ Portfolio pages are empty.
+4. Read the report. Your menu items and modules already use TZ Portfolio, so you don't need to change them. Steps 3 and 4 of the migration guide don't apply.
+5. Update every add-on and style to its TZ Portfolio 5 version from **TZ Portfolio → Extensions**, or by uploading the packages in **Addons / Styles → Install / Update**.
+6. Clear the Joomla cache and the compiled style CSS (**System → Clear Cache**), then check your portfolio pages.
+
+See [Migrating from TZ Portfolio+](./migrating-from-tz-portfolio-plus.md) for what the Migrate screen copies and how to read its report.
 
 :::tip[Template overrides]
-If your Joomla template contains overrides in `templates/<your-template>/html/com_tz_portfolio/`, compare them with the new layout files after upgrading. Old overrides written for Joomla 3 often use removed `J*` classes and must be updated. See [Overriding Layouts](../developer-guide/overriding-layouts.md).
+If your Joomla template contains overrides in `templates/<your-template>/html/com_tz_portfolio/`, compare them with the new layout files after upgrading. Overrides that use UIkit classes (`uk-*`) must be updated to the `tp-*` classes, and old overrides written for Joomla 3 often use removed `J*` classes. See [Overriding Layouts](../developer-guide/overriding-layouts.md).
 :::
 
-## Things that changed in v4
+## Things that changed in TZ Portfolio 5
+
+- **Own database tables.** TZ Portfolio uses `#__tz_portfolio_*` tables. The `#__tz_portfolio_plus_*` tables belong to TZ Portfolio+ and are only read by the Migrate screen.
+- **No UIkit.** The front-end no longer loads UIkit. Grids, masonry and filters use a small layout layer of TZ Portfolio (`tp-*` classes, loaded from `media/com_tz_portfolio`). Masonry is still available with **Enable masonry** and **Masonry Layout**.
+- **Removed options.** **Enable UIKit** and **UIKit Loading** were removed from **Options → Advanced Options** and from the modules.
+- **Image add-on.** The **UIKit Support** option is now **Lazy Load Images**.
+- **TZ Portfolio Filter module.** **Button Style** uses Bootstrap button classes: *Default*, *Primary*, *Secondary*, *Danger* and *Link*.
+
+## Things that changed in TZ Portfolio 4
 
 - Code is namespaced under `TemPlaza\Component\TZ_Portfolio`; add-ons use a `services/provider.php` and an `src/Extension` class.
 - Add-ons are installed in `components/com_tz_portfolio/add-ons/<group>/<name>` and styles in `components/com_tz_portfolio/styles/<name>`.
 - Styles compile their SCSS automatically into `media/com_tz_portfolio/css/style/`.
-- Front-end markup uses UIkit, which can be loaded from a CDN or from local files (**Options → Advanced Options**).

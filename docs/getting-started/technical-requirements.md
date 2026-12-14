@@ -4,7 +4,7 @@ sidebar_position: 2
 
 # Technical Requirements
 
-TZ Portfolio v4 runs on any server that meets the requirements of the Joomla version you use, plus a few PHP extensions.
+TZ Portfolio 5 runs on any server that meets the requirements of the Joomla version you use, plus a few PHP extensions.
 
 | Software | Minimum | Recommended |
 | --- | --- | --- |

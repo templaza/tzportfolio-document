@@ -12,8 +12,8 @@ TZ Portfolio is built around a small, stable **core** that you extend with two s
 - **Add-ons** add features. An add-on can bring a new media type (an image, a gallery, a video), a new content block (an accordion, a form, a pricing table, a button), a new type of custom field, or extra information about authors. You install only the add-ons you need.
 - **Styles** control the presentation. A Style is a design package; a **Layout** is a configuration of that Style. With the drag & drop **Layout Builder** you decide which parts of an item appear, in which order and in how many columns — and you can assign different Layouts to different menus, categories or articles.
 
-:::info[TZ Portfolio v4]
-This documentation covers **TZ Portfolio v4**, which runs on **Joomla 5 and Joomla 6**. The core is fully compatible with Joomla 6; add-ons and styles from the library are being upgraded to v4 progressively. Documentation for older versions (TZ Portfolio Plus, v2, v3) is kept on [tzportfolio.com](https://tzportfolio.com/help/document.html).
+:::info[TZ Portfolio 5]
+This documentation covers **TZ Portfolio 5**, which runs on **Joomla 5 and Joomla 6**. Add-ons and styles from the library are being upgraded to TZ Portfolio 5 progressively. Documentation for older versions (TZ Portfolio Plus, v2, v3) is kept on [tzportfolio.com](https://tzportfolio.com/help/document.html). Coming from TZ Portfolio+? See [Migrating from TZ Portfolio+](./getting-started/migrating-from-tz-portfolio-plus.md).
 :::
 
 ## Key Features
@@ -30,7 +30,7 @@ This documentation covers **TZ Portfolio v4**, which runs on **Joomla 5 and Joom
 - Featured articles, tags, date archives, author pages and **front-end submission** ("My Articles" and "Create Article")
 - Fine-grained **ACL** for articles, categories, field groups, fields, tags, add-ons, styles, layouts and extensions
 - **SEO-friendly** advanced SEF router with configurable URL prefixes
-- **UIkit** support, loaded from a CDN or locally
+- A light front-end layer for grids, masonry and filters, with no UIkit dependency
 - **Multilingual**: content language and associations, language files translated by the community on Transifex
 - Bundled modules: Portfolio, Categories, Tags, Filter and Articles Archive
 - Free and open source under the GNU GPL

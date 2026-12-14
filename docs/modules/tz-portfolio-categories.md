@@ -15,4 +15,4 @@ sidebar_position: 2
 | **Show Image** | Show | Category image. |
 | **Show Title** | Show | Category title. |
 
-**Advanced**: **Layout**, **Module Class**, **Caching**, **Cache Time**, **Enable UIKit**.
+**Advanced**: **Layout**, **Module Class**, **Caching**, **Cache Time**.

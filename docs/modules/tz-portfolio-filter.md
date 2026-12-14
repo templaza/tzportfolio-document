@@ -16,7 +16,7 @@ sidebar_position: 4
 | **Box Width** / **Box Text** | — | Width and placeholder of the input. |
 | **Search Button** | Yes | Show a submit button. |
 | **Search Button Icon** / **Icon** / **Icon Class** | No | Use an image or an icon class on the button. |
-| **Button Text**, **Button Style**, **Button Width** | | Appearance of the button (*Default*, *Primary*, *Secondary*, *Danger*, *Text*, *Link*). |
+| **Button Text**, **Button Style**, **Button Width** | | Appearance of the button. **Button Style** uses Bootstrap button classes: *Default*, *Primary* (default), *Secondary*, *Danger* and *Link*. |
 | **Search Button Inline** | No | Put the button on the same line as the input. |
 
 ## Category and fields
@@ -33,4 +33,4 @@ sidebar_position: 4
 
 **Column Large / Medium / Small / Extra Small** (*auto*, 1/1, 1/2, 1/3, 1/4, 1/6) and **Gutter** arrange the form inputs in columns.
 
-**Advanced**: **Layout**, **Module Class**, **Caching**, **Cache Time**, **Enable UIKit**, **UIKit Loading**.
+**Advanced**: **Layout**, **Module Class**, **Caching**, **Cache Time**.

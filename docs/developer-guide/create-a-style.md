@@ -113,6 +113,10 @@ $wa->registerAndUseScript(
 );
 ```
 
+## Markup
+
+TZ Portfolio does not load UIkit. Every TZ Portfolio page loads the `com_tz_portfolio.layout` preset, so you can use its `tp-*` grid, row, card and visibility classes in your templates and style them in your SCSS. See [Markup and CSS classes](./overriding-layouts.md#markup-and-css-classes).
+
 ## Templates
 
 - **Article page** – arranged with the Layout Builder; ship a [preset](../styles-and-layouts/presets.md) with a good default arrangement.

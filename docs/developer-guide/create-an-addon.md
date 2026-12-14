@@ -204,10 +204,12 @@ if (!$this->item || !$message) {
     return;
 }
 ?>
-<div class="tp-addon-hello uk-alert uk-alert-primary">
+<div class="tp-addon-hello alert alert-info">
     <?php echo $this->escape($message); ?>
 </div>
 ```
+
+TZ Portfolio does not load UIkit. The example uses Bootstrap's `alert` classes, which Cassiopeia and most Joomla templates provide. For layout, use the `tp-*` classes described in [Markup and CSS classes](./overriding-layouts.md#markup-and-css-classes).
 
 The view name matches the TZ Portfolio view that triggers it (`article`, `portfolio`, `date`…), so add `View/Portfolio` and `tmpl/portfolio` if your block should also appear in listings.
 
@@ -260,6 +262,6 @@ Language files are named `<tag>.tp_addon_<group>_<name>.ini` and keys use the pr
 ## Tips
 
 - Load CSS/JS with the Web Asset Manager in your view (`$this->document->getWebAssetManager()`), as the Vote add-on does. Add-on files are served from `components/com_tz_portfolio/add-ons/<group>/<name>/`.
-- To store data per article, use the generic `#__tz_portfolio_plus_addon_data` table through `AddOnItemModel` / `AddOnAdminModel`, or your own tables created by an install SQL.
+- To store data per article, use the generic `#__tz_portfolio_addon_data` table through `AddOnItemModel` / `AddOnAdminModel`, or your own tables created by an install SQL.
 - Media type add-ons extend the same `AddOn` class with `group="mediatype"`; they render in `onContentDisplayMediaType()` and provide the article form tab from `admin/tmpl/default.php`. See the core **Image** add-on.
 - Let users override your templates: see [Overriding Layouts](./overriding-layouts.md).

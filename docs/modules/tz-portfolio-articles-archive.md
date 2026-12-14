@@ -13,4 +13,4 @@ sidebar_position: 5
 | **Choose Menu Itemid** | Auto | Menu item used for the links. |
 | **Style** | Use Default | Layout used for rendering. |
 
-**Advanced**: **Layout**, **Module Class**, **Caching**, **Cache Time**, **Enable UIKit**.
+**Advanced**: **Layout**, **Module Class**, **Caching**, **Cache Time**.
