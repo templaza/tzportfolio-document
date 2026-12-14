@@ -29,7 +29,7 @@ The Migrate screen reads the TZ Portfolio+ tables in the database. TZ Portfolio+
 
 1. Go to **Components → TZ Portfolio → Dashboard**. When the site has TZ Portfolio+ data and TZ Portfolio is still empty, the dashboard shows *TZ Portfolio+ data was found on this site.* Click **Migrate from TZ Portfolio+**.
 
-   You can also open the screen directly at `administrator/index.php?option=com_tz_portfolio&view=migrate`, for example to migrate again later.
+   While the TZ Portfolio+ tables exist, the dashboard toolbar also has a **Migrate from TZ Portfolio+** button, for example to migrate again later. You can also open the screen directly at `administrator/index.php?option=com_tz_portfolio&view=migrate`.
 
 2. Check the summary table. For each type of data (**Categories**, **Articles**, **Fields**, **Field Groups**, **Tags**, **Layouts**, **Add-on data**) it shows the number of rows **In TZ Portfolio+** and **In TZ Portfolio**.
 3. Click **Migrate now** and confirm.
@@ -133,7 +133,7 @@ The tables are copied in one step: if an error stops the copy, none of the TZ Po
 
 ## Troubleshooting
 
-**The dashboard does not show the migration notice.** The notice only appears when TZ Portfolio is still empty and you have the **Configure ACL & Options** permission. Open the screen with the URL above.
+**The dashboard does not show the migration notice.** The notice only appears when TZ Portfolio is still empty and you have the **Configure ACL & Options** permission. Use the **Migrate from TZ Portfolio+** button in the dashboard toolbar, or open the screen with the URL above.
 
 **"No TZ Portfolio+ data was found on this site."** The tables `#__tz_portfolio_plus_content` and `#__tz_portfolio_plus_categories` are missing, for example because TZ Portfolio+ was already uninstalled. Restore them from a backup, then migrate.
 
