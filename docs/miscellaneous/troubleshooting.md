@@ -4,16 +4,17 @@ sidebar_position: 3
 
 # Troubleshooting & FAQ
 
-### Front-end pages are blank or show only the portfolio without the template
+### The Portfolio page returns an empty response or a server error
 
-If TZ Portfolio pages show unstyled content without your template (no header, menu or footer) and the server error log contains *Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.4.1"*, your site runs TZ Portfolio **4.1.2** on PHP 8.1–8.3. That release bundles a library version that requires PHP 8.4.
+With opcache's **JIT** turned on, PHP 8.1 and 8.3 can crash on the site Portfolio view: the browser shows an empty page or *connection reset*, and the server log may show a segmentation fault. PHP 8.4 is not affected. The JIT is off by default in PHP and on most hosts. If you turned it on (`opcache.jit`, `opcache.jit_buffer_size`), turn it off or switch the site to PHP 8.4.
 
-- Switch the site to **PHP 8.4** or newer in your hosting panel, or
-- update TZ Portfolio as soon as a release with a fixed library bundle is available.
+### Front-end pages stop with "Composer detected issues in your platform"
 
-### Values of some custom fields are not saved
+TZ Portfolio **4.1.2** bundled a library that required PHP 8.4. TZ Portfolio 5 bundles libraries that work on PHP 8.1 or newer. Update to the latest TZ Portfolio.
 
-In TZ Portfolio **4.1.2**, when an article has two or more fields of the **same type** (for example two *Text* fields), only the value of one of them is saved. Until a fixed release is available, use different field types where possible (e.g. *Textarea* for the second text field). {/* TODO: remove this entry once the fix in ExtraFieldsFrontHelper::getExtraField() is released. */}
+### The Dashboard shows an error in the update check or the news feed
+
+The update check and the news feed connect to `tzportfolio.com`. When your server cannot reach it, they show an error. Everything else keeps working; download updates from [GitHub Releases](https://github.com/templaza/tz_portfolio/releases) and install them by upload.
 
 ### The Portfolio filter shows only "All"
 
@@ -21,7 +22,9 @@ Open **Options** in any TZ Portfolio screen and click **Save** once. Until the g
 
 ### The Portfolio grid is not styled (one long column)
 
-The grid, filters and cards use **UIkit**. Check **Options → Advanced Options**: **Enable UIKit** must be *Yes*. If UIkit is loaded from the CDN and the CDN is blocked (firewall, privacy extension, offline intranet), set **UIKit Loading** to *Local*.
+- Clear the Joomla cache and your browser cache.
+- Check that `media/com_tz_portfolio/css/grid.css` exists and loads (look for 404 errors in the browser's network tab).
+- If you override TZ Portfolio layouts in your template, make sure the overrides use the `tp-*` classes of TZ Portfolio 5 and not the UIkit classes (`uk-*`) of older versions. See [Overriding Layouts](../developer-guide/overriding-layouts.md#from-uikit-to-tp-classes).
 
 ### The portfolio page is empty
 
@@ -31,7 +34,7 @@ The grid, filters and cards use **UIkit**. Check **Options → Advanced Options*
 
 ### Images don't appear
 
-- The article's **Media Type** must be *Image*, and the **Image** add-on must be enabled.
+- The article's **Media Type** must be set (for example *Image* or *Image Gallery*), and that media type add-on must be enabled.
 - In the category or menu item options, **Show Image** must be enabled for listings.
 - If you changed **Image Size** in the Image add-on, re-save older articles so the new sizes are generated.
 - Make sure PHP's **GD** extension is installed and `images/tz_portfolio` is writable.
@@ -41,7 +44,7 @@ The grid, filters and cards use **UIkit**. Check **Options → Advanced Options*
 - Clear the Joomla cache (**System → Clear Cache**) and your browser cache.
 - Delete `media/com_tz_portfolio/css/style/` so the style CSS is recompiled on the next page load.
 - Check your template overrides in `templates/<template>/html/com_tz_portfolio/` against the new files (see [Overriding Layouts](../developer-guide/overriding-layouts.md)).
-- If your template already loads UIkit, set **Options → Advanced Options → Enable UIKit** to *No*.
+- Overrides written for older versions may still use UIkit classes (`uk-*`), which TZ Portfolio 5 no longer loads. Replace them with the `tp-*` classes.
 
 ### Filters or "load more" don't work
 
@@ -51,7 +54,11 @@ The grid, filters and cards use **UIkit**. Check **Options → Advanced Options*
 
 ### A new add-on block doesn't show on the article page
 
-Content add-ons are not added to existing Layouts automatically. Open **TZ Portfolio → Layouts**, edit your Layout, add a column and set its **Type** to the add-on's block.
+Content add-ons are not added to existing Layouts automatically. Open **TZ Portfolio → Layouts**, edit your Layout, open the **Layout** tab and drag the add-on's element from the **Add-ons** group of the element library onto the page. See [Layout Builder](../styles-and-layouts/layout-builder.md).
+
+### My TZ Portfolio+ content is not in TZ Portfolio 5
+
+TZ Portfolio 5 has its own tables and does not read the TZ Portfolio+ data. Copy it with [Migrate from TZ Portfolio+](../administration/migrate.md).
 
 ### Online installation of add-ons or styles fails
 

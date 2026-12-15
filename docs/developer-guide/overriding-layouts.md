@@ -67,6 +67,26 @@ or, when the Layout has the option `override_html_template_site` enabled, in the
 templates/<template>/html/com_tz_portfolio/ado_extrafields_<type>/output.php
 ```
 
+## From UIkit to tp classes
+
+TZ Portfolio 5 no longer loads UIkit. Its layouts use a small layout layer of its own, `media/com_tz_portfolio/css/grid.css` (Web Asset `com_tz_portfolio.grid`), with the same breakpoints as UIkit: `@s` from 640 px, `@m` from 960 px, `@l` from 1200 px and `@xl` from 1600 px. The component stylesheet `site.css` (Web Asset `com_tz_portfolio.site`) styles the views and can be turned off with **Options → Advanced Options → Load Component CSS**. The Portfolio grid script is `tp-portfolio.js` (Web Asset `com_tz_portfolio.portfolio`).
+
+If your overrides or your own style use UIkit classes, replace them:
+
+| UIkit (TZ Portfolio+ / 4) | TZ Portfolio 5 | Use |
+| --- | --- | --- |
+| `uk-grid` (row of columns) | `tp-row` | A row of columns with a gap. Add `tp-gap-small`, `tp-gap-medium`, `tp-gap-large` or `tp-gap-collapse`. |
+| `uk-grid` + `uk-child-width-1-3@m` | `tp-grid tp-cols-1 tp-cols-3@m` | A grid of equal items, 1 to 6 per row (`tp-cols-<n>` and `tp-cols-<n>@s/@m/@l/@xl`). |
+| `uk-width-1-2@m`, `uk-width-auto`, `uk-width-expand` | `tp-w-1-2@m`, `tp-w-auto`, `tp-w-expand` | Column widths: fractions `1-1`, `1-2`, `1-3`, `2-3`, `1-4`, `3-4`, `1-5`…`4-5`, `1-6`, `5-6`, and fixed `small`, `medium`, `large`, `xlarge`, `2xlarge`. |
+| `uk-flex-middle`, `uk-grid-match` | `tp-row--middle`, `tp-row--bottom`, `tp-row--match` | Vertical alignment and equal height of the columns of a row. |
+| `uk-container`, `uk-container-small`… | `tp-container`, `tp-container-small`, `tp-container-large`, `tp-container-xlarge`, `tp-container-expand` | Containers. |
+| `uk-visible@m`, `uk-hidden@m` | `tp-visible@m`, `tp-hidden@m` | Show from / hide from a screen size. |
+| `uk-card`, `uk-card-body`, `uk-card-media-top` | `tp-card`, `tp-card__body`, `tp-card__media` | Item cards in listings. |
+
+The Layout Builder hides rows, columns and elements on a single screen size with `tpp-hidden-xs`, `tpp-hidden-s`, `tpp-hidden-m`, `tpp-hidden-l` and `tpp-hidden-xl`.
+
+Masonry is still available for the Portfolio grid. Compare your overrides with the new originals in `components/com_tz_portfolio/tmpl/` and in the System style before you change them: the article, portfolio and module layouts were restyled in TZ Portfolio 5.
+
 ## Good practice
 
 - Override only the files you need, and keep a note of the TZ Portfolio version you copied them from. After an update, compare your overrides with the new originals.

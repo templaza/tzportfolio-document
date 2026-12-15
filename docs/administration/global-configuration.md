@@ -36,6 +36,8 @@ Options for the Portfolio (listing) view.
 
 ![Options – Portfolio](/img/administration/options-portfolio.png)
 
+{/* TODO: replace this screenshot with TZ Portfolio 5 (Columns and Column Gap instead of Column Width) */}
+
 | Option | Default | Description |
 | --- | --- | --- |
 | **Choose Layout Pagination** | Ajax Button | *Default* (classic pagination), **Ajax Button** ("load more") or **Ajax Infinite Scroll**. |
@@ -49,9 +51,21 @@ Options for the Portfolio (listing) view.
 | **Enable masonry** | Yes | Arrange items of different heights as a masonry grid. |
 | **Masonry Layout** | Pack | *Pack* or *Next* placement algorithm. |
 | **Show "No more items loaded"** / **Edit text** | Hide | Message shown when there is nothing more to load. |
-| **Column Width** | 360 | Target width (px) of one grid column. |
 | **Remember Recent Article** | Yes | Reserved for styles that remember the last article a visitor opened. The System style does not use it. |
 | **Show Category Title / Image / Description In Portfolio View** | No | Show category information above the grid. |
+
+**Columns** – the number of items per row for each screen size. *Inherit* keeps the value of the next smaller screen.
+
+| Option | Default | Description |
+| --- | --- | --- |
+| **Columns: phone** | 1 | Items per row on phones (below 640 px). 1–6. |
+| **Columns: small (640px and up)** | 2 | Items per row from 640 px. |
+| **Columns: medium (960px and up)** | 3 | Items per row from 960 px. |
+| **Columns: large (1200px and up)** | Inherit | Items per row from 1200 px. |
+| **Columns: x-large (1600px and up)** | Inherit | Items per row from 1600 px. |
+| **Column Gap** | Default | Space between the items: *Small*, *Default*, *Medium*, *Large* or *None*. |
+
+With the defaults, the grid shows 1 item per row on phones, 2 on small screens and 3 from 960 px up. The same options are available in the [Portfolio menu item](../menu-items/portfolio.md) and the [TZ Portfolio module](../modules/tz-portfolio.md).
 
 **Tag Articles Listings** – **Show Tag Title** and **Choose Menu** (the menu item used to build tag links; *Auto* finds one).
 
@@ -73,10 +87,13 @@ Options for the [Categories](../menu-items/categories.md) view: **Top Level Cate
 
 | Option | Default | Description |
 | --- | --- | --- |
-| **Enable UIKit** | Yes | Load the UIkit framework used by TZ Portfolio layouts. Disable only if your template already loads UIkit 3. Without UIkit the Portfolio grid and filters are not styled. |
-| **UIKit Loading** | CDN | Load UIkit from a CDN (jsDelivr) or from local files in `media/com_tz_portfolio`. Choose *Local* if visitors or your server cannot reach the CDN, or to avoid third-party requests. |
+| **Load Component CSS** | Yes | Load the component stylesheet that styles the single article, date, categories, my articles, article form and search views for every style. Set to *No* if your template styles these views itself. |
 
-![Options – Advanced Options](/img/administration/options-advanced.png)
+{/* TODO: new screenshot of Options → Advanced Options (TZ Portfolio 5) */}
+
+:::note
+TZ Portfolio 5 no longer uses UIkit, so the **Enable UIKit** and **UIKit Loading** options of earlier versions are gone. The grid and the layouts use TZ Portfolio's own small `tp-*` layout layer, which is always loaded where it is needed.
+:::
 
 **Router** – controls the SEF URLs. See [SEF URLs](../miscellaneous/sef-urls.md) for every option.
 

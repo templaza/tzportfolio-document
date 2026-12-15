@@ -12,8 +12,8 @@ TZ Portfolio is built around a small, stable **core** that you extend with two s
 - **Add-ons** add features. An add-on can bring a new media type (an image, a gallery, a video), a new content block (an accordion, a form, a pricing table, a button), a new type of custom field, or extra information about authors. You install only the add-ons you need.
 - **Styles** control the presentation. A Style is a design package; a **Layout** is a configuration of that Style. With the drag & drop **Layout Builder** you decide which parts of an item appear, in which order and in how many columns — and you can assign different Layouts to different menus, categories or articles.
 
-:::info[TZ Portfolio v4]
-This documentation covers **TZ Portfolio v4**, which runs on **Joomla 5 and Joomla 6**. The core is fully compatible with Joomla 6; add-ons and styles from the library are being upgraded to v4 progressively. Documentation for older versions (TZ Portfolio Plus, v2, v3) is kept on [tzportfolio.com](https://tzportfolio.com/help/document.html).
+:::info[TZ Portfolio 5]
+This documentation covers **TZ Portfolio 5**, which runs on **Joomla 5 and Joomla 6** (PHP 8.1 or newer). TZ Portfolio 5 is a component of its own, separate from TZ Portfolio+: it keeps its data in its own tables and can [copy your TZ Portfolio+ content](./administration/migrate.md) when you choose to. Documentation for older versions (TZ Portfolio+, v2, v3) is kept on [tzportfolio.com](https://tzportfolio.com/help/document.html).
 :::
 
 ## Key Features
@@ -21,16 +21,17 @@ This documentation covers **TZ Portfolio v4**, which runs on **Joomla 5 and Joom
 - Built for Joomla 5 & Joomla 6, PHP 8.1+, using the modern Joomla MVC, namespaces and dependency injection
 - A stable core with two portfolio views: **Portfolio** (listing) and **Single Article**
 - **Add-on system** to extend functionality — media types, content blocks, extra fields, user information — installable by upload or online, in one click
-- **Style system** with a drag & drop **Layout Builder**, responsive column settings, presets and assignment to menus, categories and articles
+- **Style system** with a visual drag & drop **Layout Builder** (widths per screen size, undo/redo, JSON import/export), presets and assignment to menus, categories and articles
 - **Custom fields** organised in Field Groups, assignable per category, with field types such as text, textarea, dropdown list, multiple select, radio and checkboxes
 - **Multiple categories** per item (one main category and any number of secondary categories) with multi-level category filtering
-- Ajax filtering by categories or tags, sorting, first-letter filter, masonry grid, **Ajax "load more" button** or **infinite scroll**
+- Ajax filtering by categories or tags, sorting, first-letter filter, masonry grid with **columns per screen size**, **Ajax "load more" button** or **infinite scroll**
 - **Advanced search** including custom fields
-- **Image** media type with automatic image sizes, lightbox and **watermarks** (text or image)
+- Five media types in the core package: **Image** (automatic image sizes, lightbox and **watermarks**), **Image Gallery**, **Video**, **Audio** and **Quote**
 - Featured articles, tags, date archives, author pages and **front-end submission** ("My Articles" and "Create Article")
 - Fine-grained **ACL** for articles, categories, field groups, fields, tags, add-ons, styles, layouts and extensions
 - **SEO-friendly** advanced SEF router with configurable URL prefixes
-- **UIkit** support, loaded from a CDN or locally
+- A light, dependency-free layout layer (`tp-*` classes) instead of UIkit, so your pages load less CSS and JavaScript
+- **Migrate from TZ Portfolio+** in a few clicks
 - **Multilingual**: content language and associations, language files translated by the community on Transifex
 - Bundled modules: Portfolio, Categories, Tags, Filter and Articles Archive
 - Free and open source under the GNU GPL

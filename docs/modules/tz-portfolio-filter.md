@@ -33,4 +33,4 @@ sidebar_position: 4
 
 **Column Large / Medium / Small / Extra Small** (*auto*, 1/1, 1/2, 1/3, 1/4, 1/6) and **Gutter** arrange the form inputs in columns.
 
-**Advanced**: **Layout**, **Module Class**, **Caching**, **Cache Time**, **Enable UIKit**, **UIKit Loading**.
+**Advanced**: **Layout**, **Module Class**, **Caching**, **Cache Time**.

@@ -56,7 +56,7 @@ You now have a responsive, masonry portfolio grid with category filters and an A
 ## Step 5 – Arrange the article page
 
 1. Go to **TZ Portfolio → Layouts** and open the default Layout (★).
-2. In the **Layout** tab, drag rows and columns to arrange the article page. The default Layout already contains rows for *Media*, *Title*, *Information*, *Extra Fields*, *Introtext*, *Fulltext*, *Tags*, *Author Info* and *Related Articles* — try moving *Extra Fields* next to *Fulltext*.
+2. In the **Layout** tab, drag rows, columns and elements to arrange the article page. The default Layout already contains rows for the media, the title, the article info, the extra fields, the text, the tags, the author and the related articles. Try this: select the row with **Fulltext**, apply the **2/3 + 1/3** preset with **Columns on**, and drag the **Fields** element into the new right column.
 3. Click **Save** and reload the article on the front-end.
 
 See the [Layout Builder](../styles-and-layouts/layout-builder.md) for details.

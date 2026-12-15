@@ -32,6 +32,8 @@ Create it in **Content → Site Modules → New → TZ Portfolio**.
 | --- | --- | --- |
 | **Enable masonry** | Yes | Masonry grid. |
 | **Masonry Layout** | Pack | *Pack* or *Next*. |
+| **Columns: phone** / **small** / **medium** / **large** / **x-large** | 1 / 2 / 3 / Inherit / Inherit | Items per row for each screen size (below 640 px, then from 640, 960, 1200 and 1600 px). *Inherit* keeps the value of the next smaller screen. |
+| **Column Gap** | Default | Space between the items: *Small*, *Default*, *Medium*, *Large* or *None*. |
 | **Show filter** | Show | Filter buttons above the items. |
 | **Filter Type** | Categories | *Tags* or *Categories*. |
 | **Enable Resize Image** | No | Resize images for the module. |
@@ -40,4 +42,4 @@ Create it in **Content → Site Modules → New → TZ Portfolio**.
 
 Standard module options (**Layout**, **Module Class**, **Caching**, **Cache Time**) plus **Enable Lazyload**.
 
-Add-ons can add their own options to this module — for example the Image add-on adds image size settings and the Vote add-on adds rating display.
+Add-ons can add their own options to this module. For example, the Image add-on adds image size settings, the Vote add-on adds rating display, and the Image Gallery, Video and Audio media types add a **Switcher** that shows either a thumbnail or the gallery, video or audio player in the module.

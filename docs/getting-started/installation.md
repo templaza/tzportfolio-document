@@ -6,9 +6,13 @@ sidebar_position: 3
 
 TZ Portfolio is installed like any other Joomla extension and then finishes with its own setup wizard, which installs the modules, plugin, add-ons and styles that come with the package.
 
+:::info[Coming from TZ Portfolio+ or TZ Portfolio 4?]
+TZ Portfolio 5 keeps its data in its own tables (`#__tz_portfolio_*`). Installing it does not change, disable or delete anything that belongs to TZ Portfolio+, which keeps working side by side. After installation, copy your content with [Migrate from TZ Portfolio+](../administration/migrate.md). Read [Upgrading from Older Versions](./upgrading-from-older-versions.md) first.
+:::
+
 ## Install the package
 
-1. Download the latest package (`.zip`) from [GitHub Releases](https://github.com/templaza/tz_portfolio/releases/latest) or [tzportfolio.com](https://tzportfolio.com/download/core-package.html).
+1. Download the latest package (`com_tz_portfolio_v<version>.zip`) from [GitHub Releases](https://github.com/templaza/tz_portfolio/releases/latest) or [tzportfolio.com](https://tzportfolio.com/download/core-package.html).
 2. Log in to your Joomla administrator.
 3. Go to **System → Install → Extensions**.
 4. Open the **Upload Package File** tab and drop the zip file, or click **Or browse for file** and select it.
@@ -51,14 +55,14 @@ The free version is fully featured but limited to **50 articles**. A Pro license
 Open **Components → TZ Portfolio → Dashboard**. The **Information** box shows the installed and the latest version. Then check:
 
 - **System → Manage → Plugins**: *System - TZ Portfolio* is enabled.
-- **TZ Portfolio → Addons**: the core add-ons (Image, Vote, Profile and the extra field types) are enabled.
+- **TZ Portfolio → Addons**: the core add-ons are enabled: the media types **Image**, **Image Gallery**, **Video**, **Audio** and **Quote**, the content add-on **Vote**, the user add-on **Profile** and the six extra field types.
 - **TZ Portfolio → Layouts**: the Layout *system - Default* is marked as default (★).
 - **Options**: click **Options** in the toolbar of any TZ Portfolio screen once and click **Save**. Until the options have been saved, some defaults (for example the category filter of the Portfolio view) are not applied.
 
 ## Updating
 
-Install the new package over the existing one exactly as above — your content and settings are kept, and the setup wizard upgrades the database. Add-ons and styles are updated from **TZ Portfolio → Extensions** or from **Addons / Styles → Install / Update**. Always take a backup before updating.
+Install the new package over the existing one exactly as above. Your content and settings are kept, and the setup wizard upgrades the database. After an update, clear the Joomla cache (**System → Clear Cache**) and your browser cache. Add-ons and styles are updated from **TZ Portfolio → Extensions** or from **Addons / Styles → Install / Update**. Always take a backup before updating.
 
 ## Uninstalling
 
-Uninstall **TZ Portfolio** from **System → Manage → Extensions**. The component, its modules, plugin, add-ons and styles are removed. Database tables and uploaded images may be removed too, so back up first if you might need the content again.
+Uninstall **TZ Portfolio** from **System → Manage → Extensions**. The component, its modules, plugin, add-ons and styles are removed, and so are its database tables (`#__tz_portfolio_*`) with all articles, categories, fields and layouts. Back up first if you might need the content again. Uninstalling TZ Portfolio does not touch TZ Portfolio+ or its tables.

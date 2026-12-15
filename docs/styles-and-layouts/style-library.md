@@ -6,8 +6,8 @@ sidebar_position: 5
 
 TemPlaza and partners publish ready-made styles for many kinds of portfolios. Browse and install them from **TZ Portfolio → Styles → Install / Update** — each installs with a Layout and presets that reproduce its demo.
 
-:::info[Joomla 6 upgrade in progress]
-The TZ Portfolio v4 core is fully compatible with Joomla 6. Styles from the library are being upgraded for v4 and released progressively. The online installer only lists styles compatible with your installed version.
+:::info[TZ Portfolio 5]
+TZ Portfolio 5 runs on Joomla 5 and 6, and styles built for TZ Portfolio 4 still install on it. Styles from the library are being updated for TZ Portfolio 5, which no longer loads UIkit, and released progressively. The online installer only lists styles compatible with your installed version.
 :::
 
 ![The online style catalogue in Styles → Install / Update](/img/styles-and-layouts/style-catalogue.png)
@@ -38,6 +38,6 @@ The steps are the same for every style:
 3. Optionally **assign** the Layout to categories or articles, or make it the default.
 4. Create or edit a **Portfolio** menu item and select the Layout in **TZ Portfolio Layout**.
 
-{/* TODO: add one page per library style (options + screenshots) as the v4 versions are published. */}
+{/* TODO: add one page per library style (options + screenshots) as the TZ Portfolio 5 versions are published. */}
 
 Want to build your own? See [Create a Style](../developer-guide/create-a-style.md).
