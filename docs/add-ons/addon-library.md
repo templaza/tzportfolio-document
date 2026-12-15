@@ -9,7 +9,7 @@ Besides the core add-ons, TemPlaza publishes a library of free and Pro add-ons o
 ![The online add-on catalogue in Addons → Install / Update](/img/add-ons/addon-catalogue.png)
 
 :::info[Joomla 6 upgrade in progress]
-The TZ Portfolio v4 core is fully compatible with Joomla 6. Add-ons from the library are being upgraded and released for v4 one by one. The online installer only lists packages compatible with your installed version, so what you see there is always safe to install.
+The TZ Portfolio 5 core is fully compatible with Joomla 6. Add-ons from the library are being upgraded and released for TZ Portfolio 5 one by one. The online installer only lists packages compatible with your installed version, so what you see there is always safe to install.
 :::
 
 ## Content add-ons

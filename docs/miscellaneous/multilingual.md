@@ -29,4 +29,4 @@ To change a single string, use Joomla's **System → Language Overrides** — ov
 
 ## Right-to-left languages
 
-TZ Portfolio layouts use UIkit, which supports RTL. Make sure your Joomla template loads its RTL stylesheet for RTL languages.
+TZ Portfolio rows and grids use CSS flexbox and grid, which follow the text direction of the page, so columns run from right to left in RTL languages. Make sure your Joomla template loads its RTL stylesheet for RTL languages.
