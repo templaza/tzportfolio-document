@@ -1,0 +1,9 @@
+{
+  "label": "Library Add-ons",
+  "position": 10,
+  "link": {
+    "type": "generated-index",
+    "slug": "/category/library-add-ons",
+    "description": "One page for each add-on of the TZ Portfolio add-on library: what it does, how to use it in an article and its options."
+  }
+}
