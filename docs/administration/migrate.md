@@ -55,9 +55,7 @@ Modules of TZ Portfolio+ are listed under **Modules to replace**. For each one, 
 
 ## Images
 
-The folder `images/tz_portfolio_plus` is copied to `images/com_tz_portfolio`, and the cached article images in `media/tz_portfolio_plus/article/cache` are copied to `media/com_tz_portfolio/article/cache`. The paths stored in categories, articles, fields and add-on settings are rewritten to the new folders. The original folders stay where they are.
-
-Images that you upload after the migration are stored in `images/tz_portfolio`, as on any TZ Portfolio 5 site.
+The folder `images/tz_portfolio_plus` is copied to `images/tz_portfolio`, the folder TZ Portfolio uses for all its images, and the cached article images in `media/tz_portfolio_plus/article/cache` are copied to `media/com_tz_portfolio/article/cache`. The paths stored in categories, articles, fields and add-on settings are rewritten to the new folders. The original folders stay where they are.
 
 ## After the migration
 
