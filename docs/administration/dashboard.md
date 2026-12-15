@@ -18,7 +18,7 @@ sidebar_position: 1
 
 ## Migrate from TZ Portfolio+
 
-When the site also has TZ Portfolio+ data, the toolbar shows a **Migrate from TZ Portfolio+** button, and while TZ Portfolio is still empty a notice with the same button appears at the top of the Dashboard. Only users who can configure TZ Portfolio (**Configure ACL & Options**) see them. See [Migrate from TZ Portfolio+](./migrate.md).
+When the site also has TZ Portfolio+ data, the toolbar shows a **Migrate from TZ Portfolio+** button, and while TZ Portfolio is still empty a notice with the same button appears at the top of the Dashboard. Only users who can configure TZ Portfolio (**Configure ACL & Options**) see them. See [Migrate from TZ Portfolio+](../getting-started/migrating-from-tz-portfolio-plus.md).
 
 ## Intro guide
 

@@ -28,7 +28,7 @@ media/com_tz_portfolio/css/grid.css           # tp-* layout layer (rows, grids, 
 media/com_tz_portfolio/css/site.css           # component stylesheet (Options → Load Component CSS)
 media/com_tz_portfolio/js/tp-portfolio.js     # Portfolio grid: filters, masonry, load more
 media/com_tz_portfolio/css/style/             # CSS compiled from style SCSS
-images/tz_portfolio/                          # uploaded media (Image add-on)
+images/tz_portfolio/                          # uploaded media (Image add-on), also images copied from TZ Portfolio+ by the Migrate screen
 ```
 
 Useful constants (defined in `administrator/components/com_tz_portfolio/includes/defines.php`):
@@ -43,7 +43,7 @@ Useful constants (defined in `administrator/components/com_tz_portfolio/includes
 
 ## Database
 
-Since TZ Portfolio 5 the component has its own tables with the `tz_portfolio` prefix. TZ Portfolio+ and TZ Portfolio 4 used `tz_portfolio_plus` tables; TZ Portfolio 5 never writes to them, and the [Migrate view](../administration/migrate.md) copies their data on request.
+TZ Portfolio has its own tables with the `tz_portfolio` prefix:
 
 | Table | Content |
 | --- | --- |
@@ -60,6 +60,8 @@ Since TZ Portfolio 5 the component has its own tables with the `tz_portfolio` pr
 | `#__tz_portfolio_templates` | Layouts (style configurations, Layout Builder JSON, presets) |
 | `#__tz_portfolio_addon_data`, `#__tz_portfolio_addon_meta` | Generic storage for add-on data |
 
+Up to version 4, TZ Portfolio used the `#__tz_portfolio_plus_*` tables of TZ Portfolio+. Since version 5 those tables belong to TZ Portfolio+ alone: TZ Portfolio only reads them in the Migrate screen (`MigrateModel`), which copies them to its own tables. See [Migrating from TZ Portfolio+](../getting-started/migrating-from-tz-portfolio-plus.md).
+
 ## Request flow (front-end)
 
 1. The site `DisplayController` resolves the view (`portfolio`, `article`, `categories`, `date`, `search`, `myarticles`, `form`…).
@@ -67,6 +69,18 @@ Since TZ Portfolio 5 the component has its own tables with the `tz_portfolio` pr
 3. The view loads items and triggers **add-on events** (see [Add-on Events](./addon-events.md)), storing the returned HTML in `$item->event->…`.
 4. For the article view, the **Layout Builder** JSON is rendered row by row: core elements use the view's sub-templates (`default_title.php`, `default_media.php`…), content add-on elements call the add-on's `onContentDisplayArticleView()`. Rows, columns and widths are output with the `tp-*` classes of `grid.css` (see [Overriding Layouts](./overriding-layouts.md#from-uikit-to-tp-classes)).
 5. The style's SCSS is compiled with scssphp 2 (if needed) to `media/com_tz_portfolio/css/style/` and registered with the Web Asset Manager, and the style's `template.php` is executed.
+
+## Front-end assets
+
+TZ Portfolio does not load UIkit. The site `DisplayController` and every TZ Portfolio module use the Web Asset Manager preset **`com_tz_portfolio.layout`**, which loads:
+
+| Asset | File | What it does |
+| --- | --- | --- |
+| `com_tz_portfolio.grid` (style) | `media/com_tz_portfolio/css/grid.min.css` | Rows, columns, card grids, masonry, visibility helpers and small components, all with `tp-*` classes. |
+| `com_tz_portfolio.portfolio` (script) | `media/com_tz_portfolio/js/tp-portfolio.min.js` | Masonry, filter and sort for card grids, without dependencies. |
+| `fontawesome` (style) | Joomla's Font Awesome | Icons. |
+
+The breakpoints are `s` (640px), `m` (960px), `l` (1200px) and `xl` (1600px). See [Overriding Layouts](./overriding-layouts.md#markup-and-css-classes) for the classes.
 
 ## Add-on loading
 

@@ -13,7 +13,7 @@ TZ Portfolio is built around a small, stable **core** that you extend with two s
 - **Styles** control the presentation. A Style is a design package; a **Layout** is a configuration of that Style. With the drag & drop **Layout Builder** you decide which parts of an item appear, in which order and in how many columns — and you can assign different Layouts to different menus, categories or articles.
 
 :::info[TZ Portfolio 5]
-This documentation covers **TZ Portfolio 5**, which runs on **Joomla 5 and Joomla 6** (PHP 8.1 or newer). TZ Portfolio 5 is a component of its own, separate from TZ Portfolio+: it keeps its data in its own tables and can [copy your TZ Portfolio+ content](./administration/migrate.md) when you choose to. Documentation for older versions (TZ Portfolio+, v2, v3) is kept on [tzportfolio.com](https://tzportfolio.com/help/document.html).
+This documentation covers **TZ Portfolio 5**, which runs on **Joomla 5 and Joomla 6** (PHP 8.1 or newer). TZ Portfolio 5 is a component of its own, separate from TZ Portfolio+: it keeps its data in its own tables and can [copy your TZ Portfolio+ content](./getting-started/migrating-from-tz-portfolio-plus.md) when you choose to. Documentation for older versions (TZ Portfolio+, v2, v3) is kept on [tzportfolio.com](https://tzportfolio.com/help/document.html).
 :::
 
 ## Key Features

@@ -38,6 +38,7 @@ Open **Options** in any TZ Portfolio screen and click **Save** once. Until the g
 - In the category or menu item options, **Show Image** must be enabled for listings.
 - If you changed **Image Size** in the Image add-on, re-save older articles so the new sizes are generated.
 - Make sure PHP's **GD** extension is installed and `images/tz_portfolio` is writable.
+- After a migration from TZ Portfolio+, the images are in `images/tz_portfolio`. If the report says a folder could not be copied, copy the contents of `images/tz_portfolio_plus` to `images/tz_portfolio` yourself. See [Migrating from TZ Portfolio+](../getting-started/migrating-from-tz-portfolio-plus.md).
 
 ### The design looks broken after an update
 
@@ -58,7 +59,7 @@ Content add-ons are not added to existing Layouts automatically. Open **TZ Portf
 
 ### My TZ Portfolio+ content is not in TZ Portfolio 5
 
-TZ Portfolio 5 has its own tables and does not read the TZ Portfolio+ data. Copy it with [Migrate from TZ Portfolio+](../administration/migrate.md).
+TZ Portfolio 5 has its own tables and does not read the TZ Portfolio+ data. Copy it with [Migrate from TZ Portfolio+](../getting-started/migrating-from-tz-portfolio-plus.md).
 
 ### Online installation of add-ons or styles fails
 

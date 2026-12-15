@@ -89,11 +89,9 @@ Options for the [Categories](../menu-items/categories.md) view: **Top Level Cate
 | --- | --- | --- |
 | **Load Component CSS** | Yes | Load the component stylesheet that styles the single article, date, categories, my articles, article form and search views for every style. Set to *No* if your template styles these views itself. |
 
-{/* TODO: new screenshot of Options → Advanced Options (TZ Portfolio 5) */}
+{/* TODO: screenshot of Options → Advanced Options in TZ Portfolio 5 (the old one showed the removed UIkit options) */}
 
-:::note
-TZ Portfolio 5 no longer uses UIkit, so the **Enable UIKit** and **UIKit Loading** options of earlier versions are gone. The grid and the layouts use TZ Portfolio's own small `tp-*` layout layer, which is always loaded where it is needed.
-:::
+TZ Portfolio 5 no longer loads UIkit, so the **Enable UIKit** and **UIKit Loading** options of earlier versions were removed. The grid and its filters always use the TZ Portfolio layout layer.
 
 **Router** – controls the SEF URLs. See [SEF URLs](../miscellaneous/sef-urls.md) for every option.
 

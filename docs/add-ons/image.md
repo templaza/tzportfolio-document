@@ -56,7 +56,7 @@ Sizes are created when an image is saved. After changing **Image Size**, re-save
 | --- | --- |
 | **Show Feed Image** / **Feed Image Size** | Include the image in RSS feeds. |
 | **Show Original Gif Image** | Keep animated GIFs animated instead of using a resized still. |
-| **Lazy Load Images** | Load images only when they come close to the screen (native `loading="lazy"`) and print their width and height to avoid layout shifts. |
+| **Lazy Load Images** | Load images only when they come close to the screen (native `loading="lazy"`), and print their width and height to avoid layout shifts. Called **UIKit Support** before TZ Portfolio 5. |
 | **Show Image** / **Image Size** (category listings) | Image and size used in listings. |
 | **Show Image** / **Image Size** (article view) | Image and size used on the article page. |
 | **Enable Lightbox** / **Lightbox Options** / **Enable Lightbox Caption** | Open the image in a lightbox with zoom, slideshow, full screen, thumbnails, share and close buttons. |

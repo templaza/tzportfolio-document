@@ -67,9 +67,26 @@ or, when the Layout has the option `override_html_template_site` enabled, in the
 templates/<template>/html/com_tz_portfolio/ado_extrafields_<type>/output.php
 ```
 
+## Markup and CSS classes
+
+Since TZ Portfolio 5 the front-end does not use UIkit. The views and modules use a small layout layer with `tp-*` classes from `media/com_tz_portfolio/css/grid.css`, which is loaded on every TZ Portfolio page (see [Front-end assets](./architecture.md#front-end-assets)). Use these classes in your overrides so they keep working with every style:
+
+| Class | Use |
+| --- | --- |
+| `tp-grid` + `tp-cols-<n>` | Card grid with `n` columns (1–6). Add a breakpoint suffix for larger screens: `tp-cols-2@s tp-cols-3@m tp-cols-4@l`. |
+| `tp-row` + `tp-w-<a>-<b>` | Flexible row with fractional widths, for example `tp-w-1-2`, `tp-w-1-3@m`, `tp-w-2-3@l`. Also `tp-w-auto`, `tp-w-expand` and the fixed widths `tp-w-small` … `tp-w-2xlarge`. |
+| `tp-gap-small`, `tp-gap-medium`, `tp-gap-large`, `tp-gap-collapse` | Gap between the columns of a `tp-grid` or `tp-row`. |
+| `tp-card`, `tp-card__media`, `tp-card__body` | One item of a grid. |
+| `tp-hidden@<bp>`, `tp-visible@<bp>` | Hide or show an element from a breakpoint up. |
+| `tp-pills` | The filter and sort buttons of the Portfolio view. |
+
+The breakpoints are `s` (640px), `m` (960px), `l` (1200px) and `xl` (1600px). Without a suffix a class applies to every screen size.
+
+The Portfolio grid is a `tp-grid` with `data-tp-masonry="pack"` or `data-tp-masonry="next"` when masonry is enabled. Its filters use `data-tp-filter` and `data-tp-filter-control` attributes, read by `js/tp-portfolio.js`. Keep these attributes and the `js-tp-portfolio` class in overrides of `portfolio/default.php` and `portfolio/default_item.php`, or the masonry and the filters stop working.
+
 ## From UIkit to tp classes
 
-TZ Portfolio 5 no longer loads UIkit. Its layouts use a small layout layer of its own, `media/com_tz_portfolio/css/grid.css` (Web Asset `com_tz_portfolio.grid`), with the same breakpoints as UIkit: `@s` from 640 px, `@m` from 960 px, `@l` from 1200 px and `@xl` from 1600 px. The component stylesheet `site.css` (Web Asset `com_tz_portfolio.site`) styles the views and can be turned off with **Options → Advanced Options → Load Component CSS**. The Portfolio grid script is `tp-portfolio.js` (Web Asset `com_tz_portfolio.portfolio`).
+The component stylesheet `site.css` (Web Asset `com_tz_portfolio.site`) styles the views and can be turned off with **Options → Advanced Options → Load Component CSS**.
 
 If your overrides or your own style use UIkit classes, replace them:
 
@@ -87,6 +104,15 @@ The Layout Builder hides rows, columns and elements on a single screen size with
 
 Masonry is still available for the Portfolio grid. Compare your overrides with the new originals in `components/com_tz_portfolio/tmpl/` and in the System style before you change them: the article, portfolio and module layouts were restyled in TZ Portfolio 5.
 
+## Overrides from TZ Portfolio+
+
+TZ Portfolio+ overrides live in `templates/<your-template>/html/com_tz_portfolio_plus/` and `html/mod_tz_portfolio_plus_*/`. TZ Portfolio does not read these folders. To keep a change:
+
+1. Create a new override of the TZ Portfolio file, as described above.
+2. Add your change again to the new file. Don't copy the old file over it: the markup changed, and old overrides use UIkit (`uk-*`) classes, old Bootstrap classes and TZ Portfolio+ classes that no longer exist.
+3. Check the page, then delete the old override when you uninstall TZ Portfolio+.
+
+See [Migrating from TZ Portfolio+](../getting-started/migrating-from-tz-portfolio-plus.md).
 ## Good practice
 
 - Override only the files you need, and keep a note of the TZ Portfolio version you copied them from. After an update, compare your overrides with the new originals.

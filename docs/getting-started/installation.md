@@ -7,7 +7,7 @@ sidebar_position: 3
 TZ Portfolio is installed like any other Joomla extension and then finishes with its own setup wizard, which installs the modules, plugin, add-ons and styles that come with the package.
 
 :::info[Coming from TZ Portfolio+ or TZ Portfolio 4?]
-TZ Portfolio 5 keeps its data in its own tables (`#__tz_portfolio_*`). Installing it does not change, disable or delete anything that belongs to TZ Portfolio+, which keeps working side by side. After installation, copy your content with [Migrate from TZ Portfolio+](../administration/migrate.md). Read [Upgrading from Older Versions](./upgrading-from-older-versions.md) first.
+TZ Portfolio 5 keeps its data in its own tables (`#__tz_portfolio_*`). Installing it does not change, disable or delete anything that belongs to TZ Portfolio+, which keeps working side by side. After installation, copy your content with [Migrate from TZ Portfolio+](./migrating-from-tz-portfolio-plus.md). Read [Upgrading from Older Versions](./upgrading-from-older-versions.md) first.
 :::
 
 ## Install the package

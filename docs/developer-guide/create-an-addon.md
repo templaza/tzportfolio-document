@@ -204,10 +204,12 @@ if (!$this->item || !$message) {
     return;
 }
 ?>
-<div class="tp-addon-hello">
+<div class="tp-addon-hello alert alert-info">
     <?php echo $this->escape($message); ?>
 </div>
 ```
+
+TZ Portfolio does not load UIkit. The example uses Bootstrap's `alert` classes, which Cassiopeia and most Joomla templates provide. For layout, use the `tp-*` classes described in [Markup and CSS classes](./overriding-layouts.md#markup-and-css-classes).
 
 The view name matches the TZ Portfolio view that triggers it (`article`, `portfolio`, `date`…), so add `View/Portfolio` and `tmpl/portfolio` if your block should also appear in listings.
 

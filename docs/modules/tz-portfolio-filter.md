@@ -16,7 +16,7 @@ sidebar_position: 4
 | **Box Width** / **Box Text** | — | Width and placeholder of the input. |
 | **Search Button** | Yes | Show a submit button. |
 | **Search Button Icon** / **Icon** / **Icon Class** | No | Use an image or an icon class on the button. |
-| **Button Text**, **Button Style**, **Button Width** | | Appearance of the button (*Default*, *Primary*, *Secondary*, *Danger*, *Text*, *Link*). |
+| **Button Text**, **Button Style**, **Button Width** | | Appearance of the button. **Button Style** uses Bootstrap button classes: *Default*, *Primary* (default), *Secondary*, *Danger* and *Link*. |
 | **Search Button Inline** | No | Put the button on the same line as the input. |
 
 ## Category and fields

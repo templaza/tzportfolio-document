@@ -54,7 +54,7 @@ The media types **Image**, **Image Gallery**, **Video**, **Audio** and **Quote**
 | **Pricing Addon** (extra fields) | Extra fields for product attributes such as price, engine or mileage, usable as filters. |
 | **JSearch** | Shows TZ Portfolio articles in the results of Joomla's Search component (`com_search`, installed separately since Joomla 4). |
 | **Checkout bridge for Hikashop** | Shows an **Add to cart** button on portfolio items and connects them to HikaShop products. |
-| **Joomla Content** (migration) | Copies the articles of Joomla's own Articles component, with their categories and tags, into TZ Portfolio. To copy TZ Portfolio+ content, use [Migrate from TZ Portfolio+](../administration/migrate.md) instead. |
+| **Joomla Content** (migration) | Copies the articles of Joomla's own Articles component, with their categories and tags, into TZ Portfolio. To copy TZ Portfolio+ content, use [Migrate from TZ Portfolio+](../getting-started/migrating-from-tz-portfolio-plus.md) instead. |
 
 The catalogue always lists the latest version of each add-on. Check the **Installed Version** column after updating TZ Portfolio and click **Update Now** where needed.
 

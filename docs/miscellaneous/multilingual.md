@@ -29,4 +29,4 @@ To change a single string, use Joomla's **System → Language Overrides** — ov
 
 ## Right-to-left languages
 
-TZ Portfolio's rows and grids use flexbox, so the order of the columns follows the direction of the page (`dir="rtl"`). Make sure your Joomla template loads its RTL stylesheet for RTL languages. A few details of the component stylesheet, such as the border of a quote, are styled for left-to-right; adjust them in your template's CSS if needed.
+TZ Portfolio rows and grids use CSS flexbox and grid, which follow the text direction of the page, so columns run from right to left in RTL languages. Make sure your Joomla template loads its RTL stylesheet for RTL languages.

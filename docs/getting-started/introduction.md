@@ -58,4 +58,4 @@ After installation you find TZ Portfolio under **Components → TZ Portfolio**. 
 
 **Dashboard · Articles · Categories · Featured Articles · Fields · Field Groups · Tags · Addons · Layouts · Styles · Extensions · ACL**
 
-and the **Options** button (global configuration) is available in the toolbar of each list. When the site also has TZ Portfolio+ data, the Dashboard shows a **Migrate from TZ Portfolio+** button (see [Migrate from TZ Portfolio+](../administration/migrate.md)).
+and the **Options** button (global configuration) is available in the toolbar of each list. When the site also has TZ Portfolio+ data, the Dashboard shows a **Migrate from TZ Portfolio+** button (see [Migrate from TZ Portfolio+](./migrating-from-tz-portfolio-plus.md)).
