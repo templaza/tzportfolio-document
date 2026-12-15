@@ -21,6 +21,8 @@ The **Portfolio** menu item is the heart of TZ Portfolio: it displays articles f
 
 ![The Basic Options tab of a Portfolio menu item](/img/menu-items/menu-portfolio-basic.png)
 
+{/* TODO: replace this screenshot with TZ Portfolio 5 (Columns and Column Gap) */}
+
 | Option | Description |
 | --- | --- |
 | **Media Types** | Show only articles with these media types (e.g. only *Image*). |
@@ -34,7 +36,8 @@ The **Portfolio** menu item is the heart of TZ Portfolio: it displays articles f
 | **Filter Order** | *Auto*, *Ascending* or *Descending*. |
 | **Show Sort** | Let visitors sort the grid. |
 | **Enable masonry** / **Masonry Layout** | Masonry grid and its algorithm (*Pack* or *Next*). |
-| **Column Width** | Target width of one column in pixels; the number of columns adapts to the screen. |
+| **Columns: phone / small / medium / large / x-large** | Items per row for each screen size (below 640 px, then from 640, 960, 1200 and 1600 px). *Inherit* keeps the value of the next smaller screen. |
+| **Column Gap** | Space between the items: *Small*, *Default*, *Medium*, *Large* or *None*. |
 | **Enable Lazyload** | Lazy-load images. |
 
 **Ordering** – **Category Order**, **Article Order**, **Date for Ordering**.

@@ -26,21 +26,27 @@ Go to **Components → TZ Portfolio → Addons**.
 - **Enable / Disable** – a disabled add-on is ignored everywhere.
 - **Uninstall** – removes an add-on and its files.
 - **Edit** (click the title) – set the add-on's **Status** and **Access** and its options. These options are the global defaults for the add-on; many of them can be overridden per category, per article or per menu item.
-- **Data Manager** – some add-ons manage their own data (for example a form builder's submissions). If so, a **Data Manager** link is shown in the list.
+- **Data Manager** – some add-ons manage their own data (for example a form builder's submissions). If so, a **Data Manager** link is shown in the list. An add-on can only change and delete its own records there.
 
 ## Add-on options in categories, articles and menu items
 
-When an add-on defines options for views, TZ Portfolio adds them to the category, article and menu item forms. For example, the Image add-on adds **Image Size** for listings and article pages, and the Vote add-on adds **Show Vote** switches. Leave them on *Use Global* to use the add-on's own options.
+When an add-on defines options for views, TZ Portfolio adds them to the category, article and menu item forms, and to the TZ Portfolio module. For example, the Image add-on adds **Image Size** for listings and article pages, and the Vote add-on adds **Show Vote** switches. Leave them on *Use Global* to use the add-on's own options.
 
 ## Placing add-ons on the article page
 
-Content add-ons register themselves as **blocks** in the [Layout Builder](../styles-and-layouts/layout-builder.md). After installing one, open your Layout and add a column showing the new block where you want it. Media type add-ons are always rendered in the *Media* block.
+Content add-ons register themselves as **elements** in the [Layout Builder](../styles-and-layouts/layout-builder.md), in the **Add-ons** group of the element library. After installing one, open your Layout and drag its element where you want it. Media type add-ons are always rendered in the **Media** element.
 
 ## Core add-ons
+
+These add-ons come with the TZ Portfolio package and are installed by the setup wizard. Since TZ Portfolio 5, the **Image Gallery**, **Video**, **Audio** and **Quote** media types are part of the core, like **Image**.
 
 | Add-on | Group | Page |
 | --- | --- | --- |
 | Image | Media Type | [Image](./image.md) |
+| Image Gallery | Media Type | [Image Gallery](./image-gallery.md) |
+| Video | Media Type | [Video](./video.md) |
+| Audio | Media Type | [Audio](./audio.md) |
+| Quote | Media Type | [Quote](./quote.md) |
 | Vote | Content | [Vote](./vote.md) |
 | Profile | User | [User Profile](./user-profile.md) |
 | Text, Textarea, Dropdown List, Multiple Select, Radio, Checkboxes | Extra Fields | [Field Types](../custom-fields/field-types.md) |

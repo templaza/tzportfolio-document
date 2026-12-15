@@ -24,9 +24,11 @@ components/com_tz_portfolio/                  # site MVC (src/, tmpl/, forms/)
 ├── add-ons/<group>/<name>/                   # installed add-ons
 └── styles/<name>/                            # installed styles
 media/com_tz_portfolio/                       # CSS, JS, fonts, joomla.asset.json
+media/com_tz_portfolio/css/grid.css           # tp-* layout layer (rows, grids, widths, visibility)
+media/com_tz_portfolio/css/site.css           # component stylesheet (Options → Load Component CSS)
+media/com_tz_portfolio/js/tp-portfolio.js     # Portfolio grid: filters, masonry, load more
 media/com_tz_portfolio/css/style/             # CSS compiled from style SCSS
-images/tz_portfolio/                          # uploaded media (Image add-on)
-images/com_tz_portfolio/                      # images copied from TZ Portfolio+ by the Migrate screen
+images/tz_portfolio/                          # uploaded media (Image add-on), also images copied from TZ Portfolio+ by the Migrate screen
 ```
 
 Useful constants (defined in `administrator/components/com_tz_portfolio/includes/defines.php`):
@@ -65,8 +67,8 @@ Up to version 4, TZ Portfolio used the `#__tz_portfolio_plus_*` tables of TZ Por
 1. The site `DisplayController` resolves the view (`portfolio`, `article`, `categories`, `date`, `search`, `myarticles`, `form`…).
 2. `TZ_PortfolioTemplate::getTemplate()` resolves the [Layout](../styles-and-layouts/layouts.md#which-layout-is-used) and its Style.
 3. The view loads items and triggers **add-on events** (see [Add-on Events](./addon-events.md)), storing the returned HTML in `$item->event->…`.
-4. For the article view, the **Layout Builder** JSON is rendered row by row: core blocks use the view's sub-templates (`default_title.php`, `default_media.php`…), content add-on blocks call the add-on's `onContentDisplayArticleView()`.
-5. The style's SCSS is compiled (if needed) to `media/com_tz_portfolio/css/style/` and registered with the Web Asset Manager, and the style's `template.php` is executed.
+4. For the article view, the **Layout Builder** JSON is rendered row by row: core elements use the view's sub-templates (`default_title.php`, `default_media.php`…), content add-on elements call the add-on's `onContentDisplayArticleView()`. Rows, columns and widths are output with the `tp-*` classes of `grid.css` (see [Overriding Layouts](./overriding-layouts.md#from-uikit-to-tp-classes)).
+5. The style's SCSS is compiled with scssphp 2 (if needed) to `media/com_tz_portfolio/css/style/` and registered with the Web Asset Manager, and the style's `template.php` is executed.
 
 ## Front-end assets
 

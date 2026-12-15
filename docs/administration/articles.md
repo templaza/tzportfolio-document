@@ -40,7 +40,7 @@ The edit screen has the tabs **Details**, **Permissions** and, on multilingual s
 | **Main Category** | The primary category, used for the URL and breadcrumbs. Required. |
 | **Secondary Category(ies)** | Extra categories. The article also appears in their listings and filters (if **Filter Secondary Category** is enabled). |
 | **Group Field** | The Field Group whose fields you fill in for this article. The default, *Inherit from category*, uses the groups of the article's categories. |
-| **Media Type** | Required. The media add-on used for this article (e.g. *Image*), or *No Media*. |
+| **Media Type** | Required. The media add-on used for this article (*Image*, *Image Gallery*, *Video*, *Audio*, *Quote* or one from the Add-on Library), or *No Media*. |
 | **Style** | A Layout to use for this article instead of the default (*- Use Default -*). |
 | **Featured** | Show the article in Featured Articles. |
 | **Priority** | A number used when a listing is ordered by **Priority Order** or **Priority Reverse Order** (see **Article Order** in the options). |

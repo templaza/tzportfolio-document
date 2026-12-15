@@ -16,10 +16,14 @@ sidebar_position: 1
 - **Latest from our blog** – news from tzportfolio.com.
 - **License** – for Pro users, the license info, support validity and expiry date. Free users see a *TZ Portfolio is Free version* notice (the free version is limited to 50 articles) with an **Active Now** button, and can request a free personal license with **Get free TZ Portfolio - Personal License**.
 
+## Migrate from TZ Portfolio+
+
+When the site also has TZ Portfolio+ data, the toolbar shows a **Migrate from TZ Portfolio+** button, and while TZ Portfolio is still empty a notice with the same button appears at the top of the Dashboard. Only users who can configure TZ Portfolio (**Configure ACL & Options**) see them. See [Migrate from TZ Portfolio+](../getting-started/migrating-from-tz-portfolio-plus.md).
+
 ## Intro guide
 
 Most TZ Portfolio screens have an **Intro Guide** button in the toolbar. It walks you through the screen and explains each area — useful the first time you open a section.
 
 :::tip
-If the Information box keeps showing *Checking For Updates…*, your server probably blocks outgoing connections. Everything else keeps working; you can install updates manually.
+The update check and the news feed connect to tzportfolio.com. If your server cannot reach it, they show an error or keep showing *Checking For Updates…*. Everything else keeps working, and you can install updates manually.
 :::

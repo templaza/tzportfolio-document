@@ -84,6 +84,26 @@ The breakpoints are `s` (640px), `m` (960px), `l` (1200px) and `xl` (1600px). Wi
 
 The Portfolio grid is a `tp-grid` with `data-tp-masonry="pack"` or `data-tp-masonry="next"` when masonry is enabled. Its filters use `data-tp-filter` and `data-tp-filter-control` attributes, read by `js/tp-portfolio.js`. Keep these attributes and the `js-tp-portfolio` class in overrides of `portfolio/default.php` and `portfolio/default_item.php`, or the masonry and the filters stop working.
 
+## From UIkit to tp classes
+
+The component stylesheet `site.css` (Web Asset `com_tz_portfolio.site`) styles the views and can be turned off with **Options → Advanced Options → Load Component CSS**.
+
+If your overrides or your own style use UIkit classes, replace them:
+
+| UIkit (TZ Portfolio+ / 4) | TZ Portfolio 5 | Use |
+| --- | --- | --- |
+| `uk-grid` (row of columns) | `tp-row` | A row of columns with a gap. Add `tp-gap-small`, `tp-gap-medium`, `tp-gap-large` or `tp-gap-collapse`. |
+| `uk-grid` + `uk-child-width-1-3@m` | `tp-grid tp-cols-1 tp-cols-3@m` | A grid of equal items, 1 to 6 per row (`tp-cols-<n>` and `tp-cols-<n>@s/@m/@l/@xl`). |
+| `uk-width-1-2@m`, `uk-width-auto`, `uk-width-expand` | `tp-w-1-2@m`, `tp-w-auto`, `tp-w-expand` | Column widths: fractions `1-1`, `1-2`, `1-3`, `2-3`, `1-4`, `3-4`, `1-5`…`4-5`, `1-6`, `5-6`, and fixed `small`, `medium`, `large`, `xlarge`, `2xlarge`. |
+| `uk-flex-middle`, `uk-grid-match` | `tp-row--middle`, `tp-row--bottom`, `tp-row--match` | Vertical alignment and equal height of the columns of a row. |
+| `uk-container`, `uk-container-small`… | `tp-container`, `tp-container-small`, `tp-container-large`, `tp-container-xlarge`, `tp-container-expand` | Containers. |
+| `uk-visible@m`, `uk-hidden@m` | `tp-visible@m`, `tp-hidden@m` | Show from / hide from a screen size. |
+| `uk-card`, `uk-card-body`, `uk-card-media-top` | `tp-card`, `tp-card__body`, `tp-card__media` | Item cards in listings. |
+
+The Layout Builder hides rows, columns and elements on a single screen size with `tpp-hidden-xs`, `tpp-hidden-s`, `tpp-hidden-m`, `tpp-hidden-l` and `tpp-hidden-xl`.
+
+Masonry is still available for the Portfolio grid. Compare your overrides with the new originals in `components/com_tz_portfolio/tmpl/` and in the System style before you change them: the article, portfolio and module layouts were restyled in TZ Portfolio 5.
+
 ## Overrides from TZ Portfolio+
 
 TZ Portfolio+ overrides live in `templates/<your-template>/html/com_tz_portfolio_plus/` and `html/mod_tz_portfolio_plus_*/`. TZ Portfolio does not read these folders. To keep a change:
@@ -93,7 +113,6 @@ TZ Portfolio+ overrides live in `templates/<your-template>/html/com_tz_portfolio
 3. Check the page, then delete the old override when you uninstall TZ Portfolio+.
 
 See [Migrating from TZ Portfolio+](../getting-started/migrating-from-tz-portfolio-plus.md).
-
 ## Good practice
 
 - Override only the files you need, and keep a note of the TZ Portfolio version you copied them from. After an update, compare your overrides with the new originals.

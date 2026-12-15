@@ -9,17 +9,17 @@ TZ Portfolio 5 runs on any server that meets the requirements of the Joomla vers
 | Software | Minimum | Recommended |
 | --- | --- | --- |
 | Joomla | 5.0 | 6.x (latest) |
-| PHP | 8.1 | 8.3 or newer |
+| PHP | 8.1 (8.3 for Joomla 6) | 8.3 or newer |
 | MySQL | 8.0 | 8.0+ |
 | MariaDB | 10.4 | 10.6+ |
 | PostgreSQL | not supported by TZ Portfolio | — |
 
 :::note
-The minimum PHP and database versions are also those required by Joomla 5 and 6 themselves. Always check the [Joomla technical requirements](https://manual.joomla.org/docs/next/get-started/technical-requirements/) for the exact version you install.
+The minimum PHP and database versions are also those required by Joomla 5 and 6 themselves: Joomla 6 needs PHP 8.3 or newer. Always check the [Joomla technical requirements](https://manual.joomla.org/docs/next/get-started/technical-requirements/) for the exact version you install.
 :::
 
-:::caution[TZ Portfolio 4.1.2 and PHP versions below 8.4]
-The library bundle shipped with TZ Portfolio **4.1.2** contains a package that declares PHP **8.4.1** as its minimum. On PHP 8.1–8.3 the front-end pages stop with *Composer detected issues in your platform*. Use PHP 8.4 or newer with 4.1.2, or update to a TZ Portfolio release that fixes the bundle. See [Troubleshooting](../miscellaneous/troubleshooting.md#front-end-pages-are-blank-or-show-only-the-portfolio-without-the-template).
+:::caution[opcache JIT on PHP 8.1 and 8.3]
+With opcache's **JIT** turned on, PHP 8.1 and 8.3 can crash on the site Portfolio view (PHP 8.4 is not affected). The JIT is off by default in PHP and on most hosts. If you turned it on (`opcache.jit` / `opcache.jit_buffer_size`), turn it off or use PHP 8.4. See [Troubleshooting](../miscellaneous/troubleshooting.md#the-portfolio-page-returns-an-empty-response-or-a-server-error).
 :::
 
 ## PHP extensions and settings
@@ -33,7 +33,7 @@ The installer checks these settings and warns you if something is missing:
 
 ## Outgoing connections
 
-The Dashboard (latest version, blog feed) and the online installer for add-ons and styles connect to `tzportfolio.com`. If your hosting provider blocks outgoing connections, you can still install everything manually by uploading the package files.
+The Dashboard (latest version, blog feed) and the online installer for add-ons and styles connect to `tzportfolio.com`. If your hosting provider blocks outgoing connections, the Dashboard's update check and news feed show an error, but everything else works and you can still install everything manually by uploading the package files.
 
 ## Browser
 

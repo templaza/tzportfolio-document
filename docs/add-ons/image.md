@@ -4,7 +4,7 @@ sidebar_position: 2
 
 # Image (Media Type)
 
-The **Image** add-on is the core media type. It lets you attach an image to each article, creates resized copies automatically, shows them in listings and on the article page (with an optional lightbox), and can stamp a watermark.
+The **Image** add-on is the main core media type. It lets you attach an image to each article, creates resized copies automatically, shows them in listings and on the article page (with an optional lightbox), and can stamp a watermark.
 
 ## Using it in an article
 

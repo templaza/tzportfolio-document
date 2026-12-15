@@ -10,7 +10,8 @@ TZ Portfolio has a long history: **TZ Portfolio** (v1–v2, Joomla 2.5/3), **TZ 
 
 1. **Back up** the full site (files and database), e.g. with Akeeba Backup.
 2. Work on a **staging copy** first.
-3. Make a list of the add-ons and styles you use — each must be available in a version for TZ Portfolio 5. Check [Add-on Library](../add-ons/addon-library.md) and [Style Library](../styles-and-layouts/style-library.md).
+3. Make a list of the add-ons and styles you use — each must be available in a version for TZ Portfolio 5. Check [Add-on Library](../add-ons/addon-library.md) and [Style Library](../styles-and-layouts/style-library.md). Add-ons and styles built for TZ Portfolio 4 still install on TZ Portfolio 5.
+4. Make sure the site meets the [Technical Requirements](./technical-requirements.md): Joomla 5 or 6 and PHP 8.1 or newer (PHP 8.3 or newer for Joomla 6).
 
 ## From TZ Portfolio+
 
@@ -29,8 +30,12 @@ TZ Portfolio 4 kept its data in the `#__tz_portfolio_plus_*` tables. TZ Portfoli
 
 See [Migrating from TZ Portfolio+](./migrating-from-tz-portfolio-plus.md) for what the Migrate screen copies and how to read its report.
 
+## From TZ Portfolio 5.x to a newer 5.x
+
+Install the new package over the existing one. Your content and settings are kept, and the setup wizard upgrades the database. Then update your add-ons and styles from **TZ Portfolio → Extensions**, or upload their packages in **Addons / Styles → Install / Update**.
+
 :::tip[Template overrides]
-If your Joomla template contains overrides in `templates/<your-template>/html/com_tz_portfolio/`, compare them with the new layout files after upgrading. Overrides that use UIkit classes (`uk-*`) must be updated to the `tp-*` classes, and old overrides written for Joomla 3 often use removed `J*` classes. See [Overriding Layouts](../developer-guide/overriding-layouts.md).
+If your Joomla template contains overrides in `templates/<your-template>/html/com_tz_portfolio/`, compare them with the new layout files after upgrading. Overrides that use UIkit classes (`uk-*`) must be updated to the `tp-*` classes, and old overrides written for Joomla 3 often use removed `J*` classes. See [Overriding Layouts](../developer-guide/overriding-layouts.md#from-uikit-to-tp-classes).
 :::
 
 ## Things that changed in TZ Portfolio 5
@@ -39,6 +44,10 @@ If your Joomla template contains overrides in `templates/<your-template>/html/co
 - **No UIkit.** The front-end no longer loads UIkit. Grids, masonry and filters use a small layout layer of TZ Portfolio (`tp-*` classes, loaded from `media/com_tz_portfolio`). Masonry is still available with **Enable masonry** and **Masonry Layout**.
 - **Removed options.** **Enable UIKit** and **UIKit Loading** were removed from **Options → Advanced Options** and from the modules.
 - **Image add-on.** The **UIKit Support** option is now **Lazy Load Images**.
+- **New Layout Builder.** **Layouts → Edit → Layout** is rebuilt; layouts saved in the old format are converted when you open them. See [Layout Builder](../styles-and-layouts/layout-builder.md).
+- **More media types in the core.** **Image Gallery**, **Video**, **Audio** and **Quote** are installed with TZ Portfolio, like **Image**.
+- **Responsive portfolio columns.** Set the number of columns per screen size and the gap in **Options → Portfolio**, in the Portfolio menu item and in the TZ Portfolio module. They replace the old **Column Width** option.
+- **Restyled** article, portfolio and module layouts.
 - **TZ Portfolio Filter module.** **Button Style** uses Bootstrap button classes: *Default*, *Primary*, *Secondary*, *Danger* and *Link*.
 
 ## Things that changed in TZ Portfolio 4

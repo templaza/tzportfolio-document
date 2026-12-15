@@ -13,7 +13,7 @@ A **Layout** is a configuration of a [Style](./styles.md): its options, its arti
 - The **Default** column shows the default Layout (★). Click the star of another Layout, or select it and click **Default**, to change it. **Assigned** shows whether the Layout is assigned to menus, categories or articles.
 - **Edit** opens a Layout.
 - To copy a Layout, open it and click **Save as Copy** — the quickest way to create a variation.
-- The delete button removes the selected Layouts (in 4.1.2 its label is shown untranslated as *styles delete*). Make another Layout the default before deleting the current default one.
+- **Delete** removes the selected Layouts. Make another Layout the default before deleting the current default one.
 
 ## Editing a Layout
 

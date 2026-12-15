@@ -107,7 +107,7 @@ TZ Portfolio uses its own copy of the images (see below). After you uninstall TZ
 | Add-ons | For each add-on installed in both components, its options and its enabled state are copied, and its data is moved to the TZ Portfolio add-on. The data of an add-on that TZ Portfolio does not have is not copied. |
 | Permissions | The permissions of TZ Portfolio+ and of its items (categories, articles, fields, tags, add-ons…) are copied. |
 | Options | The TZ Portfolio+ **Options** are copied to TZ Portfolio. Options that TZ Portfolio no longer has are left out. A masonry portfolio sets **Enable masonry** to *Yes* with **Masonry Layout** *Pack*. |
-| Images | `images/tz_portfolio_plus` is copied to `images/com_tz_portfolio`, and `media/tz_portfolio_plus/article/cache` to `media/com_tz_portfolio/article/cache`. The image paths in the copied articles, categories, fields and add-on data point to the new folders. |
+| Images | `images/tz_portfolio_plus` is copied to `images/tz_portfolio`, the folder TZ Portfolio uses for all its images, and `media/tz_portfolio_plus/article/cache` to `media/com_tz_portfolio/article/cache`. The image paths in the copied articles, categories, fields and add-on data point to the new folders. |
 
 The screen does **not** copy menu items, modules, template overrides, language overrides, or the add-on and style packages themselves.
 

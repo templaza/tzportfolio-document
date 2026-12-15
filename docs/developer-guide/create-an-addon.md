@@ -221,7 +221,10 @@ Files in `admin/forms/views/` are merged into TZ Portfolio forms:
 | --- | --- |
 | `admin/forms/views/article.xml` | The article form (use `<fields name="attribs">`). |
 | `admin/forms/views/category.xml` | The category form (use `<fields name="params">`). |
-| `admin/forms/modules/mod_tz_portfolio.xml` | The TZ Portfolio module form. |
+| `admin/forms/menus/<view>.xml` | The menu item form of a TZ Portfolio view, e.g. `admin/forms/menus/portfolio.xml` or `admin/forms/menus/date.xml`. Use `<view>_<layout>.xml` for another layout of the view. |
+| `admin/forms/modules/<module>.xml` | The form of a TZ Portfolio module, e.g. `admin/forms/modules/mod_tz_portfolio.xml`. |
+
+The older locations (`views/<view>/tmpl/<layout>.xml` for menu items and `modules/<module>/<module>.xml` for modules) are still read, but new add-ons should use `admin/forms/menus/` and `admin/forms/modules/`.
 
 `admin/forms/views/article.xml`
 
@@ -256,12 +259,14 @@ Language files are named `<tag>.tp_addon_<group>_<name>.ini` and keys use the pr
 
 1. Zip the **contents** of the `hello` folder so that `hello.xml` is at the root of the zip.
 2. Go to **TZ Portfolio → Addons → Install / Update → Upload**, choose the zip and click **Upload & Install**.
-3. Open your Layout, add a column and set its **Type** to **Hello**.
+3. Open your Layout and drag the **Hello** element from the **Add-ons** group of the [Layout Builder](../styles-and-layouts/layout-builder.md) onto the page.
 4. Edit an article, fill in **Message** and view it on the front-end.
 
 ## Tips
 
 - Load CSS/JS with the Web Asset Manager in your view (`$this->document->getWebAssetManager()`), as the Vote add-on does. Add-on files are served from `components/com_tz_portfolio/add-ons/<group>/<name>/`.
 - To store data per article, use the generic `#__tz_portfolio_addon_data` table through `AddOnItemModel` / `AddOnAdminModel`, or your own tables created by an install SQL.
+- Style your output with your own CSS or with the `tp-*` classes of TZ Portfolio (see [Overriding Layouts](./overriding-layouts.md#from-uikit-to-tp-classes)). UIkit is no longer loaded since TZ Portfolio 5.
 - Media type add-ons extend the same `AddOn` class with `group="mediatype"`; they render in `onContentDisplayMediaType()` and provide the article form tab from `admin/tmpl/default.php`. See the core **Image** add-on.
+- **Data Manager.** An add-on with its own records shows a **Data Manager** link when its `getDataManager()` returns an array, for example `['addon_view' => 'items']`. The add-on's admin model can check and shape a record before it is stored with `prepareSaveData(array $item, array $data)`, which returns the row to store or `false` (with `setError()`) to stop the save, and clean up what belongs to a record (files, for example) in `beforeDeleteData($table)`. Return `'toolbar' => false` in the array to hide the default **New / Edit / Delete** buttons when your manager is not a list of records. The Data Manager checks the form token and only lets an add-on change and delete its own records.
 - Let users override your templates: see [Overriding Layouts](./overriding-layouts.md).

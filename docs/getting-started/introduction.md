@@ -41,7 +41,7 @@ An **add-on** is a small package that adds a feature. There are several add-on g
 
 | Group | Purpose | Examples |
 | --- | --- | --- |
-| `mediatype` | The main media of an article | Image (core), Gallery, Video, Audio |
+| `mediatype` | The main media of an article | Image, Image Gallery, Video, Audio, Quote (core), Link, Grid Gallery |
 | `content` | Extra blocks or behaviour around the content | Vote (core), Accordion, Form Builder, Button, Pricing |
 | `extrafields` | Types of custom fields | Text, Textarea, Dropdown List, Multiple Select, Radio, Checkboxes (core) |
 | `user` | Extra information about authors | Profile (core) |
@@ -58,4 +58,4 @@ After installation you find TZ Portfolio under **Components → TZ Portfolio**. 
 
 **Dashboard · Articles · Categories · Featured Articles · Fields · Field Groups · Tags · Addons · Layouts · Styles · Extensions · ACL**
 
-and the **Options** button (global configuration) is available in the toolbar of each list.
+and the **Options** button (global configuration) is available in the toolbar of each list. When the site also has TZ Portfolio+ data, the Dashboard shows a **Migrate from TZ Portfolio+** button (see [Migrate from TZ Portfolio+](./migrating-from-tz-portfolio-plus.md)).
