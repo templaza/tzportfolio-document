@@ -80,8 +80,17 @@ Modules of TZ Portfolio+ keep reading the TZ Portfolio+ tables. **Modules to rep
    | `mod_tz_portfolio_plus_filter` | [TZ Portfolio Filter](../modules/tz-portfolio-filter.md) |
    | `mod_tz_portfolio_plus_tags` | [TZ Portfolio Tags](../modules/tz-portfolio-tags.md) |
    | `mod_tz_portfolio_plus_articles_archive` | [TZ Portfolio Archived Articles](../modules/tz-portfolio-articles-archive.md) |
+   | `mod_tz_portfolio_plus_articles` | [TZ Portfolio - Articles](../modules/tz-portfolio-articles.md) for the *default* (list) layout, or [TZ Portfolio (Articles Module)](../modules/tz-portfolio.md) for the *portfolio* layout |
+   | `mod_tz_portfolio_plus_carousel` | [TZ Portfolio - Carousel](../modules/tz-portfolio-carousel.md) |
+   | `mod_tz_flex_grid` | [TZ Portfolio - Flex Grid](../modules/tz-portfolio-flex-grid.md) |
+   | `mod_tz_infinite_carousel` | [TZ Portfolio - Infinite Carousel](../modules/tz-portfolio-infinite-carousel.md) |
+   | `mod_tz_portfolio_plus_single_article` | [TZ Portfolio - Single Article](../modules/tz-portfolio-single-article.md) |
+
+   The **Replace with** column of **Modules to replace** names this module for you. A module marked *not installed* is missing from your site: install or reinstall TZ Portfolio to add it.
 
 2. Give it the same title, position, options, access level, language and menu assignment as the old module, and save it.
+
+   Some options of the old modules are gone: the animation and lazy-load options of the carousel (the new carousel does not use Owl Carousel), and the **Show …** options of the single article module (what it shows now comes from the [Layout Builder](../styles-and-layouts/layout-builder.md)).
 3. Unpublish the TZ Portfolio+ module.
 
 ## Step 5. Check overrides and language overrides
