@@ -7,7 +7,7 @@ sidebar_position: 4
 The **Video** add-on makes a YouTube or Vimeo video, or any embed code, the media of an article. Listings show a thumbnail; the article page shows the player. Since TZ Portfolio 5 it is part of the core package and installed with TZ Portfolio.
 
 :::note
-Do not confuse it with the **Video** *content* add-on of the [Add-on Library](./addon-library.md), which inserts extra videos into the article text. The two add-ons can be installed side by side.
+Do not confuse it with the **Video** *content* add-on of the [Add-on Library](./library/video.md), which inserts extra videos into the article text. The two add-ons can be installed side by side.
 :::
 
 {/* TODO: screenshot of the Video tab in the article form */}
