@@ -20,39 +20,35 @@ TZ Portfolio 5 keeps its data in its own tables (`#__tz_portfolio_*`). Installin
 
 ## The setup wizard
 
-The wizard runs in five steps. Do not close the browser tab until it finishes.
+The wizard runs in four steps. Do not close the browser tab until it finishes.
 
-1. **License** – if you own TZ Portfolio Pro, enter your **token key** and click **Check Licences**. Otherwise click **Skip This Step** to install the free version.
+1. **Database Configuration** – choose whether to **Install Sample Data**.
 
-   ![Step 1 – License](/img/getting-started/setup-license.png)
-
-2. **Database Configuration** – choose whether to **Install Sample Data**.
-
-   ![Step 2 – Database Configuration](/img/getting-started/setup-sample-data.png)
+   ![Step 1 – Database Configuration](/img/getting-started/setup-sample-data.png)
 
    :::warning[Sample data]
    Installing sample data **removes all TZ Portfolio articles created before**. Only install it on a fresh site or a test copy.
    :::
 
-3. **Installation** – extracts the component files and initialises the database, admin files, site files and media files. Each line turns to *Success*; click **Next Step**.
+2. **Installation** – extracts the component files and initialises the database, admin files, site files and media files. Each line turns to *Success*; click **Next Step**.
 
-   ![Step 3 – Installation](/img/getting-started/setup-installation.png)
+   ![Step 2 – Installation](/img/getting-started/setup-installation.png)
 
-4. **Extensions** – lists the bundled modules, plugin, add-ons and style. Click **Install Add-ons** and wait for *100% Completed*, then click **Next Step**.
+3. **Extensions** – lists the bundled modules, plugin, add-ons and style. Click **Install Add-ons** and wait for *100% Completed*, then click **Next Step**.
 
-   ![Step 4 – Extensions](/img/getting-started/setup-extensions.png)
+   ![Step 3 – Extensions](/img/getting-started/setup-extensions.png)
 
-5. **Completed** – click **Continue to Backend** to open the TZ Portfolio Dashboard, or **Launch Frontend** to see your site.
+4. **Completed** – click **Continue to Backend** to open the TZ Portfolio Dashboard, or **Launch Frontend** to see your site.
 
-   ![Step 5 – Completed](/img/getting-started/setup-completed.png)
+   ![Step 4 – Completed](/img/getting-started/setup-completed.png)
 
 :::info[Free version limit]
-The free version is fully featured but limited to **50 articles**. A Pro license removes the limit; you can add your token key later from the Dashboard.
+The free version is fully featured but limited to **50 articles**. A Pro license removes the limit. Since TZ Portfolio 5.0.1 the wizard no longer asks for a license: enter your **Token Key** in **Options** and click **Active Now** in the component. See [Free version and Pro license](../administration/dashboard.md#free-version-and-pro-license).
 :::
 
 ## Check the installation
 
-Open **Components → TZ Portfolio → Dashboard**. The **Information** box shows the installed and the latest version. Then check:
+Open **Components → TZ Portfolio → Dashboard**. The version card in the sidebar shows the installed version and whether it is up to date. Then check:
 
 - **System → Manage → Plugins**: *System - TZ Portfolio* is enabled.
 - **TZ Portfolio → Addons**: the core add-ons are enabled: the media types **Image**, **Image Gallery**, **Video**, **Audio** and **Quote**, the content add-on **Vote**, the user add-on **Profile** and the six extra field types.
@@ -61,7 +57,7 @@ Open **Components → TZ Portfolio → Dashboard**. The **Information** box show
 
 ## Updating
 
-Install the new package over the existing one exactly as above. Your content and settings are kept, and the setup wizard upgrades the database. After an update, clear the Joomla cache (**System → Clear Cache**) and your browser cache. Add-ons and styles are updated from **TZ Portfolio → Extensions** or from **Addons / Styles → Install / Update**. Always take a backup before updating.
+Install the new package over the existing one exactly as above. Your content, settings and an activated Pro license are kept, and the setup wizard upgrades the database. After an update, clear the Joomla cache (**System → Clear Cache**) and your browser cache. Add-ons and styles are updated from **TZ Portfolio → Extensions** or from **Addons / Styles → Install / Update**. Always take a backup before updating.
 
 ## Uninstalling
 

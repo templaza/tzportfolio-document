@@ -14,7 +14,7 @@ TZ Portfolio **4.1.2** bundled a library that required PHP 8.4. TZ Portfolio 5 b
 
 ### The Dashboard shows an error in the update check or the news feed
 
-The update check and the news feed connect to `tzportfolio.com`. When your server cannot reach it, they show an error. Everything else keeps working; download updates from [GitHub Releases](https://github.com/templaza/tz_portfolio/releases) and install them by upload.
+The update check and the news feed connect to `tzportfolio.com`. When your server cannot reach it, the version card shows *Could not check for updates* and the blog feed stays empty. Everything else keeps working; download updates from [GitHub Releases](https://github.com/templaza/tz_portfolio/releases) and install them by upload.
 
 ### The Portfolio filter shows only "All"
 

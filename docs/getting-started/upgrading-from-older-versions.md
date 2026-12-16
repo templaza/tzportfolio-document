@@ -32,7 +32,7 @@ See [Migrating from TZ Portfolio+](./migrating-from-tz-portfolio-plus.md) for wh
 
 ## From TZ Portfolio 5.x to a newer 5.x
 
-Install the new package over the existing one. Your content and settings are kept, and the setup wizard upgrades the database. Then update your add-ons and styles from **TZ Portfolio → Extensions**, or upload their packages in **Addons / Styles → Install / Update**.
+Install the new package over the existing one. Your content, settings and an activated Pro license are kept, and the setup wizard upgrades the database. Since 5.0.1 the wizard no longer has a License step: if you use TZ Portfolio Pro, activate it in the component (see [Free version and Pro license](../administration/dashboard.md#free-version-and-pro-license)). Then update your add-ons and styles from **TZ Portfolio → Extensions**, or upload their packages in **Addons / Styles → Install / Update**.
 
 :::tip[Template overrides]
 If your Joomla template contains overrides in `templates/<your-template>/html/com_tz_portfolio/`, compare them with the new layout files after upgrading. Overrides that use UIkit classes (`uk-*`) must be updated to the `tp-*` classes, and old overrides written for Joomla 3 often use removed `J*` classes. See [Overriding Layouts](../developer-guide/overriding-layouts.md#from-uikit-to-tp-classes).

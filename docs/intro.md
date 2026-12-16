@@ -32,8 +32,8 @@ This documentation covers **TZ Portfolio 5**, which runs on **Joomla 5 and Jooml
 - **SEO-friendly** advanced SEF router with configurable URL prefixes
 - A light, dependency-free layout layer (`tp-*` classes) instead of UIkit, so your pages load less CSS and JavaScript
 - **Migrate from TZ Portfolio+** in a few clicks
-- **Multilingual**: content language and associations, language files translated by the community on Transifex
-- Bundled modules: Portfolio, Categories, Tags, Filter and Articles Archive
+- **Multilingual**: content language and associations, with language files per part that you can translate and override
+- Ten bundled modules: Portfolio, Categories, Tags, Filter, Articles Archive, Articles, Carousel, Flex Grid, Infinite Carousel and Single Article
 - Free and open source under the GNU GPL
 
 ## How the pieces fit together
