@@ -28,7 +28,7 @@ The **Portfolio** menu item is the heart of TZ Portfolio: it displays articles f
 | **Media Types** | Show only articles with these media types (e.g. only *Image*). |
 | **Article Limit** | Articles loaded per page / per "load more". |
 | **Introtext Limit** | Shorten the intro text in the grid. |
-| **Use Filter First Letter** / **First Letter Text** | A–Z filter above the grid. |
+| **Use Filter First Letter** / **First Letter Text** | A–Z filter above the grid. Click a letter to show only the articles whose title starts with it, and click the active letter again to show all articles. |
 | **Show Filter** | Show filter buttons. |
 | **Show All Filters** | Show both tag and category filters. |
 | **Filter Type** | *Tags* or *Categories*. |

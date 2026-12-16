@@ -4,17 +4,71 @@ sidebar_position: 1
 
 # Dashboard
 
-**Components → TZ Portfolio → Dashboard** is the starting page of TZ Portfolio. It gives you an overview of the product and quick access to every section.
+**Components → TZ Portfolio → Dashboard** is the starting page of TZ Portfolio. It shows how much content you have, what changed recently and whether TZ Portfolio is up to date, and it takes you to every section in one click.
 
-![The TZ Portfolio Dashboard](/img/administration/dashboard.png)
+{/* TODO: screenshot of the TZ Portfolio 5.0.1 Dashboard (welcome header, key figures, Recent Articles, Quick links and the sidebar) */}
 
-## What you see
+The Dashboard follows the Joomla administrator template, so it also works in dark mode.
 
-- **Quick links** – large buttons to Articles, Categories, Featured Articles, Fields, Field Groups, Tags, Addons, Layouts, Styles, Extensions and ACL.
-- **Information** – the installed version, the latest available version and whether your installation is **up to date** or **requires updating**, plus links to the documentation, the live demo, video tutorials, the forum and the fan page.
-- **Addon Statistics** and **Style Statistics** – how many add-ons and styles are available, installed and in need of an update.
+## Welcome header
+
+The top of the page says **Welcome to TZ Portfolio** and has two buttons:
+
+- **New Article** – opens the article form.
+- **New Category** – opens the category form.
+
+## Key figures
+
+Below the header, four cards show the totals of your site. Click a card to open the matching list.
+
+| Card | What it shows |
+| --- | --- |
+| **Articles** | The number of articles, with how many are *published*, *unpublished* and *awaiting review*. In the free version the card also shows a bar with how many of the 50 allowed articles you use, for example *12 of 50 (Free version limit)*. |
+| **Featured** | The number of featured articles. |
+| **Categories** | The number of categories. |
+| **Fields** | The number of extra fields. |
+
+## Recent Articles
+
+**Recent Articles** lists the five latest articles, with their category, author, created date, status and a star for featured articles. Click a title to edit the article, or **View all** to open the article list. While you have no articles yet, the card shows a **New Article** button instead.
+
+## Quick links
+
+**Quick links** groups the sections of TZ Portfolio, each with a short description:
+
+| Group | Links |
+| --- | --- |
+| **Content** | Articles, Categories, Featured Articles, Tags |
+| **Custom Fields** | Fields, Field Groups |
+| **Appearance** | Styles, Layouts |
+| **System** | Addons, Extensions, ACL, Configuration |
+
+You only see the links to the sections that your user group is allowed to manage (see [ACL](./acl.md)). **Configuration** opens the global [Options](./global-configuration.md).
+
+## Sidebar
+
+The sidebar on the right is shown to users who can manage extensions in Joomla (the **Access Administration Interface** permission of **System → Manage → Extensions**). It has these cards:
+
+- **TZ Portfolio** version – the installed version and its status: *Checking For Updates…*, **Software Is Up To Date**, **Requires Updating** with the **Latest** version and an **Update Now** button (opens **System → Update → Extensions**), or *Could not check for updates* when tzportfolio.com cannot be reached.
+- **License Info** – for Pro users: the license title, the license reference, the **Date Expiry** and **Support Valid** dates, each marked **Expired** when it has passed, and a **Delete** button that removes the license from this site.
+- **Add-ons & Styles** – how many add-ons and styles are installed and how many add-ons have an update. Click a figure to open the add-on list, the style list or the add-on installer.
 - **Latest from our blog** – news from tzportfolio.com.
-- **License** – for Pro users, the license info, support validity and expiry date. Free users see a *TZ Portfolio is Free version* notice (the free version is limited to 50 articles) with an **Active Now** button, and can request a free personal license with **Get free TZ Portfolio - Personal License**.
+- **Help & Community** – links to the documentation (this site), video tutorials, the forum, the Facebook group and the fan page.
+- **Get free TZ Portfolio - Personal License** – shown while no license is active, with a **Get Now** button.
+
+## Free version and Pro license
+
+The free version is fully featured but limited to **50 articles**. While no Pro license is active, every TZ Portfolio screen shows a *TZ Portfolio is Free version* notice with an **Active Now** button. To activate Pro:
+
+1. Get your token key from your account on [tzportfolio.com](https://tzportfolio.com).
+2. Click **Options** in the toolbar, enter it in **Token Key** on the **General** tab and click **Save & Close**.
+3. Click **Active Now** in the notice. If your account has more than one license, choose the license for this site and click **Active**.
+
+The **License Info** card then appears in the Dashboard sidebar.
+
+:::note
+Since TZ Portfolio 5.0.1 the setup wizard no longer asks for a license. You activate Pro inside the component as described above, and an update no longer removes an activated license.
+:::
 
 ## Migrate from TZ Portfolio+
 
@@ -25,5 +79,5 @@ When the site also has TZ Portfolio+ data, the toolbar shows a **Migrate from TZ
 Most TZ Portfolio screens have an **Intro Guide** button in the toolbar. It walks you through the screen and explains each area — useful the first time you open a section.
 
 :::tip
-The update check and the news feed connect to tzportfolio.com. If your server cannot reach it, they show an error or keep showing *Checking For Updates…*. Everything else keeps working, and you can install updates manually.
+The update check and the news feed connect to tzportfolio.com. If your server cannot reach it, the version card shows *Could not check for updates* and the blog feed stays empty. Everything else keeps working, and you can install updates manually.
 :::

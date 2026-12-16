@@ -179,8 +179,8 @@ const config = {
                 href: 'https://github.com/templaza/tz_portfolio/discussions',
               },
               {
-                label: 'Translate on Transifex',
-                href: 'https://www.transifex.com/templaza-com/tz-portfolio',
+                label: 'Chat on Discord',
+                href: 'https://discord.gg/j7gNY7d5kv',
               },
             ],
           },

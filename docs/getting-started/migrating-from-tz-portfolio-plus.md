@@ -45,7 +45,20 @@ If TZ Portfolio already has articles, categories, fields, tags, layouts or add-o
 
 ## Step 3. Update the menu items
 
-TZ Portfolio+ menu items still open TZ Portfolio+. Below the summary, **Menu items to update** lists every site menu item that does so, with its menu and its view. For each one:
+TZ Portfolio+ menu items still open TZ Portfolio+. Below the summary, **Menu items to update** lists every site menu item that does so, with its menu and its view.
+
+### Switch them all at once
+
+After you have copied the data, the list has a **Switch the menu items to TZ Portfolio** button:
+
+1. Click **Switch the menu items to TZ Portfolio** and confirm.
+2. Read the report. It says how many menu items now open TZ Portfolio.
+
+Each menu item keeps its ID, title, alias and options and opens the same view of TZ Portfolio, so links that use its `Itemid` and your home page keep working. A menu item whose view TZ Portfolio does not have is left unchanged and named in the report: edit it as described below. To go back to TZ Portfolio+, edit the menu items by hand.
+
+### Or update them one by one
+
+For each menu item:
 
 1. Open the menu item in **Menus**.
 2. Next to **Menu Item Type**, click **Select** and choose the matching type under **TZ Portfolio**:
@@ -99,7 +112,7 @@ The Migrate screen does not change files. Check these yourself:
 
 - **Template overrides.** Overrides for TZ Portfolio+ live in `templates/<your-template>/html/com_tz_portfolio_plus/` and `html/mod_tz_portfolio_plus_*/`. TZ Portfolio reads `html/com_tz_portfolio/` and `html/mod_tz_portfolio*/`. Don't just copy the old files over: start from the TZ Portfolio originals and add your changes again. The markup changed: TZ Portfolio 5 uses its own `tp-*` classes instead of UIkit (`uk-*`) and the old Bootstrap grid. See [Overriding Layouts](../developer-guide/overriding-layouts.md).
 - **Language overrides.** In **System → Language Overrides**, keys that start with `COM_TZ_PORTFOLIO_PLUS_` only change TZ Portfolio+. Create the same override for the matching `COM_TZ_PORTFOLIO_` key.
-- **Links in your content.** Links such as `index.php?option=com_tz_portfolio_plus&view=article&id=…` in Joomla articles or Custom modules still open TZ Portfolio+. Change them to `option=com_tz_portfolio`.
+- **Links in your content.** In the copied TZ Portfolio articles and categories, links such as `index.php?option=com_tz_portfolio_plus&view=article&id=…` are changed to `option=com_tz_portfolio` for you. Links in Joomla articles, Custom modules and other extensions are not: they still open TZ Portfolio+, so change them to `option=com_tz_portfolio` yourself.
 
 ## Step 6. Uninstall TZ Portfolio+
 
@@ -118,7 +131,7 @@ TZ Portfolio uses its own copy of the images (see below). After you uninstall TZ
 | Options | The TZ Portfolio+ **Options** are copied to TZ Portfolio. Options that TZ Portfolio no longer has are left out. A masonry portfolio sets **Enable masonry** to *Yes* with **Masonry Layout** *Pack*. |
 | Images | `images/tz_portfolio_plus` is copied to `images/tz_portfolio`, the folder TZ Portfolio uses for all its images, and `media/tz_portfolio_plus/article/cache` to `media/com_tz_portfolio/article/cache`. The image paths in the copied articles, categories, fields and add-on data point to the new folders. |
 
-The screen does **not** copy menu items, modules, template overrides, language overrides, or the add-on and style packages themselves.
+The screen does **not** copy menu items (use the switch button in [Step 3](#step-3-update-the-menu-items) instead), modules, template overrides, language overrides, or the add-on and style packages themselves.
 
 ## Migrating again
 

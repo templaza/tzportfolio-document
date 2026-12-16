@@ -24,6 +24,17 @@ The originals are in `components/com_tz_portfolio/tmpl/<view>/`. Examples:
 
 You can create them from **System → Site Templates → (your template) → Create Overrides → Components → com_tz_portfolio**.
 
+Since TZ Portfolio 5.0.1 a **style** can also override the component views, and you can override a view for one style only. TZ Portfolio looks for a view file in these folders, from highest to lowest priority:
+
+```text
+1. templates/<template>/html/com_tz_portfolio/styles/<style>/<layout>/<view>/<file>.php
+2. templates/<template>/html/com_tz_portfolio/<view>/<file>.php
+3. components/com_tz_portfolio/styles/<style>/html/com_tz_portfolio/<layout>/<view>/<file>.php
+4. components/com_tz_portfolio/tmpl/<view>/<file>.php
+```
+
+`<style>` is the style of the Layout used by the page (for example `system`) and `<layout>` is the sub-layout chosen in that Layout (usually `default`). Use folder 1 to change a view only for pages that use one style, and folder 3 when you build a style (see [Create a Style](./create-a-style.md#templates)).
+
 Each Layout Builder block of the article page is one `default_<block>.php` file: `title`, `media`, `introtext`, `fulltext`, `extrafields`, `tags`, `category`, `parent_category`, `author`, `author_about`, `created_date`, `modified_date`, `published_date`, `hits`, `icons`, `project_link`, `related`.
 
 ## 2. Add-on views

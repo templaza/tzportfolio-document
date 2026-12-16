@@ -120,6 +120,7 @@ TZ Portfolio does not load UIkit. Every TZ Portfolio page loads the `com_tz_port
 ## Templates
 
 - **Article page** – arranged with the Layout Builder; ship a [preset](../styles-and-layouts/presets.md) with a good default arrangement.
+- **Component views** – override any file of a front-end view in `html/com_tz_portfolio/<layout>/<view>/<file>.php`, for example `html/com_tz_portfolio/default/portfolio/default_item.php` (TZ Portfolio 5.0.1 or newer). See [Overriding Layouts](./overriding-layouts.md#1-component-views).
 - **Add-on templates** – override any add-on view in `html/com_tz_portfolio/<layout>/<view>/ado_<group>_<name>/<file>.php`, and field types in `html/com_tz_portfolio/<layout>/ado_extrafields_<type>/<file>.php`. See [Overriding Layouts](./overriding-layouts.md).
 - **Sub-layouts** – create several folders under `html/com_tz_portfolio/` (e.g. `default`, `classic`) to let users switch between variations with the Layout's **Layout** option.
 

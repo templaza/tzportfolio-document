@@ -15,7 +15,7 @@ TZ Portfolio works with Joomla's core multilingual system.
 
 ## Interface translation
 
-Language packs for TZ Portfolio are translated by the community on [Transifex](https://www.transifex.com/templaza-com/tz-portfolio). Language files are installed per part:
+TZ Portfolio ships with English (`en-GB`) language files. To translate it, copy the `en-GB` files of each part to your language tag, translate the strings and install them in the folders below. To share a translation or ask whether one exists, join the [TZ Portfolio Discord server](https://discord.gg/j7gNY7d5kv). Language files are installed per part:
 
 | Part | Files |
 | --- | --- |

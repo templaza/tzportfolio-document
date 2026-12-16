@@ -19,7 +19,7 @@ The configuration has the tabs **General**, **Portfolio**, **Date Articles Listi
 | **Token Key** | — | Your TZ Portfolio Pro token key, used to activate Pro and to download Pro add-ons and styles. |
 | **Article Limit** | 10 | Number of articles per page/load in listings. |
 | **Introtext Limit** | — | Limits the length of the intro text shown in listings. Empty = no limit. |
-| **Use Filter First Letter** | No | Show an A–Z filter above the listing. |
+| **Use Filter First Letter** | No | Show an A–Z filter above the listing. A second click on the active letter clears the filter. |
 | **First Letter Text** | a,b,…,z | The letters shown in the first-letter filter, comma separated. Change it for other alphabets. |
 | **Article Listing Columns** | — | Split articles into this many columns in the Search, Date, Tag and User article lists. |
 | **Enable Lazyload** | No | Load images only when they scroll into view. |
