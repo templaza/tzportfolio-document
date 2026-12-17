@@ -8,6 +8,8 @@ sidebar_position: 5
 
 ![The Date Articles view](/img/menu-items/fe-date.png)
 
+In TZ Portfolio 5 the Date view has a new card layout that shows extra fields as compact key facts. Add-ons, for example the media types, can add their own options to this menu item (in `admin/forms/menus/date.xml`).
+
 ## Settings
 
 - **Choose a Category** – limit the list to some categories (empty = all).
