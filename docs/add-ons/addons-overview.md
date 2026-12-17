@@ -52,3 +52,7 @@ These add-ons come with the TZ Portfolio package and are installed by the setup 
 | Text, Textarea, Dropdown List, Multiple Select, Radio, Checkboxes | Extra Fields | [Field Types](../custom-fields/field-types.md) |
 
 More add-ons are listed in the [Add-on Library](./addon-library.md).
+
+## Add-ons in modules
+
+Add-ons also work in the modules that ship with TZ Portfolio ([Articles](../modules/tz-portfolio-articles.md), [Carousel](../modules/tz-portfolio-carousel.md), [Flex Grid](../modules/tz-portfolio-flex-grid.md), [Infinite Carousel](../modules/tz-portfolio-infinite-carousel.md) and [Single Article](../modules/tz-portfolio-single-article.md)) without extra layouts. Since TZ Portfolio 5.0.1 the options saved on an article or a menu item reach the add-ons, so, for example, [Google Map](./library/google-map.md) shows the map and [Password](./library/password.md) shows the article's own message.

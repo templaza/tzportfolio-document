@@ -4,6 +4,6 @@
   "link": {
     "type": "generated-index",
     "slug": "/category/modules",
-    "description": "Site modules bundled with TZ Portfolio for showing portfolio content anywhere on your website."
+    "description": "Site modules bundled with TZ Portfolio for showing portfolio content anywhere on your website. The setup wizard installs them and uninstalling TZ Portfolio removes them."
   }
 }

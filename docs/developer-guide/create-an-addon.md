@@ -270,3 +270,15 @@ Language files are named `<tag>.tp_addon_<group>_<name>.ini` and keys use the pr
 - Media type add-ons extend the same `AddOn` class with `group="mediatype"`; they render in `onContentDisplayMediaType()` and provide the article form tab from `admin/tmpl/default.php`. See the core **Image** add-on.
 - **Data Manager.** An add-on with its own records shows a **Data Manager** link when its `getDataManager()` returns an array, for example `['addon_view' => 'items']`. The add-on's admin model can check and shape a record before it is stored with `prepareSaveData(array $item, array $data)`, which returns the row to store or `false` (with `setError()`) to stop the save, and clean up what belongs to a record (files, for example) in `beforeDeleteData($table)`. Return `'toolbar' => false` in the array to hide the default **New / Edit / Delete** buttons when your manager is not a list of records. The Data Manager checks the form token and only lets an add-on change and delete its own records.
 - Let users override your templates: see [Overriding Layouts](./overriding-layouts.md).
+
+## Add-ons in modules
+
+Since TZ Portfolio 5.0.1 add-ons also work in the TZ Portfolio modules that ship with the component (Articles, Carousel, Flex Grid, Infinite Carousel and Single Article). The article and menu item options are passed to the models of your add-on, so an add-on can read the options saved on an article or a menu item.
+
+A module can ship its own add-on layout in:
+
+```text
+modules/<module>/tmpl/ado_<group>_<name>/<layout>.php
+```
+
+If the module has no such file, any `mod_tz_portfolio_*` module falls back to the layout of the add-on and to the module options defined for `mod_tz_portfolio`. An add-on therefore works in these modules without extra layouts.

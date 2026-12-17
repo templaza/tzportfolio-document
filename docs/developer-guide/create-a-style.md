@@ -131,3 +131,7 @@ Name language files `<tag>.tpl_<name>.ini` (or the legacy `<tag>.tp_style_<name>
 ## Package and install
 
 Zip the contents of the style folder (with `template.xml` at the root), then install it from **TZ Portfolio → Styles → Install / Update → Upload**. A Layout is created for the new style; open it, build the article page and save a preset.
+
+## Layout name of a style
+
+When a style's layout was never saved in the admin, TZ Portfolio takes its name from the style's `config/default.json`. The name is used for the `<layout>` folder in `components/com_tz_portfolio/styles/<style>/html/com_tz_portfolio/<layout>/<view>/`.

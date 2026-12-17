@@ -37,3 +37,15 @@ Installing a style automatically creates a Layout for it (for the System style: 
 - **Load Style** – load the style's own stylesheet in addition to the component CSS.
 
 The System style is a good base to start from when you [create your own style](../developer-guide/create-a-style.md).
+
+## Style overrides of the component views
+
+Since TZ Portfolio 5.0.1 a style can override the **Portfolio**, **Article**, **Categories**, **Date**, **Form**, **My Articles** and **Search** views. The style used is the one chosen in the menu item or the category, not only the default style.
+
+A site template can still override a style, without touching the style itself, in:
+
+```text
+templates/<template>/html/com_tz_portfolio/styles/<style>/
+```
+
+For the full lookup order, see [Overriding Layouts](../developer-guide/overriding-layouts.md#1-component-views). To build these overrides into your own style, see [Create a Style](../developer-guide/create-a-style.md#templates).
