@@ -12,8 +12,7 @@ Front-end pages of TZ Portfolio are created with Joomla menu items. Go to **Menu
 | --- | --- | --- |
 | **Portfolio** | Articles from one or more categories as a filterable grid | [Portfolio](./portfolio.md) |
 | **Single Article** | One article | [Single Article](./single-article.md) |
-| **List All Categories** | A list of categories and subcategories | [Categories](./categories.md) |
-| **List All Categories - Grid** | The same, as a grid of category cards | [Categories](./categories.md) |
+| **List All Categories** | A list or a grid of categories and subcategories | [Categories](./categories.md) |
 | **Date Articles** | Articles grouped by date (archive) | [Date Articles](./date-articles.md) |
 | **Search** | A search form including custom fields, and results | [Search](./search.md) |
 | **My Articles** | The logged-in user's own articles | [My Articles & Create Article](./my-articles-and-create-article.md) |
