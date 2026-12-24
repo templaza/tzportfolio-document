@@ -244,6 +244,13 @@ The older locations (`views/<view>/tmpl/<layout>.xml` for menu items and `module
 
 Add-on forms can use the field types `tzpadding` (responsive padding), `tzmargin` and `tzborderwidth` (border width). TZ Portfolio loads the form of an add-on by its full path, so two add-ons with the same name in different groups (for example the content and the media type *Video*) no longer get each other's form.
 
+## Pages of an add-on
+
+Since TZ Portfolio 5.1.0 an add-on can have its own pages with menu item types and short addresses:
+
+- Menu item types of an add-on are found in `admin/forms/menus/` and also in `tmpl/<view>/<layout>.xml` of the add-on.
+- The router class of an add-on is used when it implements `Joomla\CMS\Component\Router\RouterInterface`. TZ Portfolio then builds and parses the short addresses of the add-on's pages with it.
+
 ## 7. Language – `language/en-GB/en-GB.tp_addon_content_hello.ini`
 
 ```ini

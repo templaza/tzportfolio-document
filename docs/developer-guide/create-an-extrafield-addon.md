@@ -143,6 +143,17 @@ Template files are looked up in this order (the first one found wins, later entr
 
 Available files: `input.php` (admin/front-end form), `output.php` (details view), `searchinput.php` (search form).
 
+## Control what the search reads
+
+Since TZ Portfolio 5.1.0 the keyword search of the Portfolio and Search views, and the [Smart Search plugin](../add-ons/smart-search-plugin.md), look into the values of extra fields. A field class can decide which text they read by overriding two methods of `ExtraFieldCommon`:
+
+| Method | What it does |
+| --- | --- |
+| `getSearchTexts($value)` | Receives the stored value and returns an array of strings that a visitor can find. Return an empty array when there is nothing to find. Return `null` (the default) to use the stored value without markup. |
+| `getSearchColumn(string $column)` | Receives the column of the stored value and returns the SQL expression that holds its text for the keyword search. Return an empty string when the field has no text to find. The default returns the column. |
+
+Override them when your field does not store plain text, for example when it stores an ID or JSON and the visitor reads something else.
+
 ## Language
 
 ```ini
