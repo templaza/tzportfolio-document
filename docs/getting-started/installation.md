@@ -65,6 +65,17 @@ TZ Portfolio 5.1.1 is a security and bug fix release. Take a backup, install the
 
 If you override `default_infinite_scroll.php`, check it as described in [Overriding Layouts](../developer-guide/overriding-layouts.md#load-more-and-infinite-scroll-override).
 
+### Updating TZ Portfolio+
+
+TZ Portfolio+ (the legacy line, Joomla 4 and 5) is in maintenance mode and only gets security fixes. To update it to 2.7.6 or newer:
+
+1. Take a full backup of your files and database.
+2. Install the TZ Portfolio+ package over your current version in **System → Install → Extensions**.
+3. Go through **every step of the setup wizard** that opens, until it says the installation is complete. The wizard copies the new files. If you leave it early, the old files stay on your site.
+4. In **System → Manage → Extensions**, check that **TZ Portfolio+** shows the new version.
+
+There are no database changes: your content, add-ons and styles stay as they are. See [Security update: TZ Portfolio 5.1.1 and TZ Portfolio+ 2.7.6](../miscellaneous/security-update-december-2026.md) and plan your move to TZ Portfolio 5 with [Migrating from TZ Portfolio+](./migrating-from-tz-portfolio-plus.md).
+
 ## Uninstalling
 
 Uninstall **TZ Portfolio** from **System → Manage → Extensions**. The component, its modules, plugin, add-ons and styles are removed, and so are its database tables (`#__tz_portfolio_*`) with all articles, categories, fields and layouts. Back up first if you might need the content again. Uninstalling TZ Portfolio does not touch TZ Portfolio+ or its tables.

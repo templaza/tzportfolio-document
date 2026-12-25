@@ -42,6 +42,10 @@ Open **Options → Permissions** (or **ACL → Component**). Besides the standar
 
 Open a section to set its rules for each user group. Individual items (a category, an article, a field group, a field, an add-on) can also have their own **Permissions** tab that overrides the section defaults.
 
+:::note[TZ Portfolio+ 2.7.6]
+In TZ Portfolio+ 2.7.6, installing add-ons, extensions and templates needs the component permission **Configure ACL & Options**. The **Create** permission is no longer enough, so grant it to the groups that install extensions. TZ Portfolio+ also checks the access level of an article for logged-in users, not only for guests. See [Security update](../miscellaneous/security-update-december-2026.md).
+:::
+
 ## Installing add-ons, styles and extensions
 
 Since TZ Portfolio 5.1.0 only **Super Users** can install add-ons, styles and extensions inside TZ Portfolio, whatever the permissions of other groups are. Other users who could do this before lose this ability. See [Security](../miscellaneous/security.md) for how to report a vulnerability.
