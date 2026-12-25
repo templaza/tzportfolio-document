@@ -59,6 +59,12 @@ Open **Components → TZ Portfolio → Dashboard**. The version card in the side
 
 Install the new package over the existing one exactly as above. Your content, settings and an activated Pro license are kept, and the setup wizard upgrades the database. After an update, clear the Joomla cache (**System → Clear Cache**) and your browser cache. Add-ons and styles are updated from **TZ Portfolio → Extensions** or from **Addons / Styles → Install / Update**. Always take a backup before updating.
 
+### Updating to TZ Portfolio 5.1.1
+
+TZ Portfolio 5.1.1 is a security and bug fix release. Take a backup, install the package over your current version and go through **every step** of the setup wizard, because the wizard copies the new files. There are no database changes since 5.1.0. See [Security update](../miscellaneous/security-update-december-2026.md) for the details and the steps if the administrator of a 5.1.0 site with a Pro license shows an error 500 (temporarily rename `administrator/components/com_tz_portfolio/includes/license.php`, install 5.1.1, then rename the file back).
+
+If you override `default_infinite_scroll.php`, check it as described in [Overriding Layouts](../developer-guide/overriding-layouts.md#load-more-and-infinite-scroll-override).
+
 ## Uninstalling
 
 Uninstall **TZ Portfolio** from **System → Manage → Extensions**. The component, its modules, plugin, add-ons and styles are removed, and so are its database tables (`#__tz_portfolio_*`) with all articles, categories, fields and layouts. Back up first if you might need the content again. Uninstalling TZ Portfolio does not touch TZ Portfolio+ or its tables.
