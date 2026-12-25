@@ -22,7 +22,7 @@ Go to **Components → TZ Portfolio → Addons**.
 - The list shows every installed add-on with its **type** (group), **element**, **access**, **version**, **date** and **author**. Protected add-ons (shown with a lock, e.g. *Media Type - Image*) cannot be uninstalled.
 
 ![The Addons Manager](/img/add-ons/addons-list.png)
-- **Install / Update** opens the online catalogue and manual upload (see [Extensions](../administration/extensions.md)).
+- **Install / Update** (in TZ Portfolio+ 2.7.6 and newer, installing needs the **Configure ACL & Options** permission, not only **Create**) opens the online catalogue and manual upload (see [Extensions](../administration/extensions.md)).
 - **Enable / Disable** – a disabled add-on is ignored everywhere.
 - **Uninstall** – removes an add-on and its files.
 - **Edit** (click the title) – set the add-on's **Status** and **Access** and its options. These options are the global defaults for the add-on; many of them can be overridden per category, per article or per menu item.

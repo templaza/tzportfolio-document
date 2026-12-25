@@ -8,6 +8,10 @@ TZ Portfolio 5 and TZ Portfolio+ are two separate Joomla components. They have t
 
 The **Migrate from TZ Portfolio+** screen copies your TZ Portfolio+ data to TZ Portfolio. It does not change TZ Portfolio+ or its tables, so your site keeps working while you switch your menu items and modules over. TZ Portfolio+ and its data stay until you uninstall it.
 
+:::info[TZ Portfolio+ is in maintenance mode]
+TZ Portfolio+ gets security fixes only. [TZ Portfolio+ 2.7.6](../miscellaneous/security-update-december-2026.md) is a security-only release, and new features go to TZ Portfolio 5. Until you have migrated, keep TZ Portfolio+ on 2.7.6 or newer and follow [Updating TZ Portfolio+](./installation.md#updating-tz-portfolio).
+:::
+
 ## Before you start
 
 1. **Back up** the full site (files and database), for example with Akeeba Backup.
