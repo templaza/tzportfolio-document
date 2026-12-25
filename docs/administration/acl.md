@@ -12,6 +12,7 @@ Open **Options → Permissions** (or **ACL → Component**). Besides the standar
 
 | Action | What it allows |
 | --- | --- |
+| **Use Web Services** | Use the [web services (REST API)](../developer-guide/web-services.md) of TZ Portfolio with a Joomla API token. What the user may create, edit and delete through the API still depends on the other permissions. *(Since 5.1.0)* |
 | **Manage Articles** | Open the Articles screen. |
 | **Manage Categories** | Open the Categories screen. |
 | **Manage Fields** / **Manage Field Groups** | Open the Fields / Field Groups screens. |
@@ -44,6 +45,14 @@ Open a section to set its rules for each user group. Individual items (a categor
 :::note[TZ Portfolio+ 2.7.6]
 In TZ Portfolio+ 2.7.6, installing add-ons, extensions and templates needs the component permission **Configure ACL & Options**. The **Create** permission is no longer enough, so grant it to the groups that install extensions. TZ Portfolio+ also checks the access level of an article for logged-in users, not only for guests. See [Security update](../miscellaneous/security-update-december-2026.md).
 :::
+
+## Installing add-ons, styles and extensions
+
+Since TZ Portfolio 5.1.0 only **Super Users** can install add-ons, styles and extensions inside TZ Portfolio, whatever the permissions of other groups are. Other users who could do this before lose this ability. See [Security](../miscellaneous/security.md) for how to report a vulnerability.
+
+## Front-end articles
+
+When articles are created and edited on the front end, the permissions of the category and the article count: authors need **Create** on the category, or **Edit** / **Edit Own** on the article. Authors with **Edit Own** can edit their own articles.
 
 ## Typical setups
 

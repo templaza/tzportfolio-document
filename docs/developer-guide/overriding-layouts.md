@@ -37,6 +37,19 @@ Since TZ Portfolio 5.0.1 a **style** can also override the component views, and 
 
 Each Layout Builder block of the article page is one `default_<block>.php` file: `title`, `media`, `introtext`, `fulltext`, `extrafields`, `tags`, `category`, `parent_category`, `author`, `author_about`, `created_date`, `modified_date`, `published_date`, `hits`, `icons`, `project_link`, `related`.
 
+### Load more and infinite scroll override
+
+:::warning[Check overrides of `default_infinite_scroll.php` (TZ Portfolio 5.1.1)]
+In TZ Portfolio 5.1.1 `$this->ajaxLink` of the Portfolio view is an unescaped, plain URL. The keyword and the letter of the visitor are added after the URL is routed. If your override of `portfolio/default_infinite_scroll.php` prints it with `htmlspecialchars_decode()`, change it to encode the value where it is printed into JavaScript, for example:
+
+```php
+$ajaxLink = json_encode((string) $this->ajaxLink, JSON_HEX_TAG | JSON_HEX_AMP | JSON_HEX_APOS | JSON_HEX_QUOT | JSON_INVALID_UTF8_SUBSTITUTE);
+// ... var __path = '.$ajaxLink.';
+```
+
+The `json_encode()` call adds the quotes, so do not wrap the value in quotes again. See [Security update](../miscellaneous/security-update-december-2026.md).
+:::
+
 ## 2. Add-on views
 
 Add-on templates (for example the Vote block or the Image media) live in `components/com_tz_portfolio/add-ons/<group>/<name>/tmpl/<view>/default.php`. They can be overridden in the **style** or in the **Joomla template**. Locations, from lowest to highest priority:

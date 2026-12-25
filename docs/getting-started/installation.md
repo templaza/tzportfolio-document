@@ -4,7 +4,7 @@ sidebar_position: 3
 
 # Installation
 
-TZ Portfolio is installed like any other Joomla extension and then finishes with its own setup wizard, which installs the modules, plugin, add-ons and styles that come with the package.
+TZ Portfolio is installed like any other Joomla extension and then finishes with its own setup wizard, which installs the modules, plugins, add-ons and styles that come with the package.
 
 :::info[Coming from TZ Portfolio+ or TZ Portfolio 4?]
 TZ Portfolio 5 keeps its data in its own tables (`#__tz_portfolio_*`). Installing it does not change, disable or delete anything that belongs to TZ Portfolio+, which keeps working side by side. After installation, copy your content with [Migrate from TZ Portfolio+](./migrating-from-tz-portfolio-plus.md). Read [Upgrading from Older Versions](./upgrading-from-older-versions.md) first.
@@ -50,14 +50,20 @@ The free version is fully featured but limited to **50 articles**. A Pro license
 
 Open **Components → TZ Portfolio → Dashboard**. The version card in the sidebar shows the installed version and whether it is up to date. Then check:
 
-- **System → Manage → Plugins**: *System - TZ Portfolio* is enabled.
+- **System → Manage → Plugins**: *System - TZ Portfolio* is enabled. Since 5.1.0 the package also installs *Smart Search - TZ Portfolio* (group Finder) and *Web Services - TZ Portfolio* (group Web Services).
 - **TZ Portfolio → Addons**: the core add-ons are enabled: the media types **Image**, **Image Gallery**, **Video**, **Audio** and **Quote**, the content add-on **Vote**, the user add-on **Profile** and the six extra field types.
 - **TZ Portfolio → Layouts**: the Layout *system - Default* is marked as default (★).
 - **Options**: click **Options** in the toolbar of any TZ Portfolio screen once and click **Save**. Until the options have been saved, some defaults (for example the category filter of the Portfolio view) are not applied.
 
 ## Updating
 
-Install the new package over the existing one exactly as above. Your content, settings and an activated Pro license are kept, and the setup wizard upgrades the database. After an update, clear the Joomla cache (**System → Clear Cache**) and your browser cache. Add-ons and styles are updated from **TZ Portfolio → Extensions** or from **Addons / Styles → Install / Update**. Always take a backup before updating.
+Install the new package over the existing one exactly as above. Your content, settings and an activated Pro license are kept, and the setup wizard upgrades the database. After an update, clear the Joomla cache (**System → Clear Cache**) and your browser cache. After updating from 5.0.x to 5.1.0, run **Components → Smart Search → Index** once so that your existing projects are added to the index (see [Smart Search – TZ Portfolio](../add-ons/smart-search-plugin.md)), and review **Options → Search**: the option *Search word from introtext* was replaced by **Search keywords in**. Only Super Users can install add-ons, styles and extensions from now on. Add-ons and styles are updated from **TZ Portfolio → Extensions** or from **Addons / Styles → Install / Update**. Always take a backup before updating.
+
+### Updating to TZ Portfolio 5.1.1
+
+TZ Portfolio 5.1.1 is a security and bug fix release. Take a backup, install the package over your current version and go through **every step** of the setup wizard, because the wizard copies the new files. There are no database changes since 5.1.0. See [Security update](../miscellaneous/security-update-december-2026.md) for the details and the steps if the administrator of a 5.1.0 site with a Pro license shows an error 500 (temporarily rename `administrator/components/com_tz_portfolio/includes/license.php`, install 5.1.1, then rename the file back).
+
+If you override `default_infinite_scroll.php`, check it as described in [Overriding Layouts](../developer-guide/overriding-layouts.md#load-more-and-infinite-scroll-override).
 
 ### Updating TZ Portfolio+
 

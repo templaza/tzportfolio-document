@@ -77,7 +77,18 @@ Show/hide and link switches for the [Date Articles](../menu-items/date-articles.
 
 ## Search
 
-Options for the [Search](../menu-items/search.md) view: show intro, **Show Category** filter, **Parent Cat. ID** and **Show Parent Root**, **Include Subcategories**, **Show Group Field Title**, and the information shown in results (author, dates, read more, hits, tags, **Show Media Box**, icons, print, email).
+Options for the [Search](../menu-items/search.md) view and for the keyword search of the Portfolio view (the [TZ Portfolio Filter module](../modules/tz-portfolio-filter.md)). Since TZ Portfolio 5.1.0 a keyword is looked for in more places:
+
+| Option | Default | Description |
+| --- | --- | --- |
+| **Search keywords in** | Everywhere | Where a keyword is looked for: **Title**, **Article text**, **Extra fields**, **Category** and **Tags**. The title is always searched. Leave the field empty to search everywhere. Extra fields are searched only when the visitor may see them. |
+| **Match keywords** | All words | How a keyword of several words is matched: **All words**, **Any word** or **Exact phrase**. Words in double quotes are always searched as one phrase. |
+
+:::note[Removed option]
+The option **Search word from introtext** was removed in TZ Portfolio 5.1.0 and replaced by **Search keywords in**. Review these two options after you update.
+:::
+
+The Search tab also has: show intro, **Show Category** filter, **Parent Cat. ID** and **Show Parent Root**, **Include Subcategories**, **Show Group Field Title**, and the information shown in results (author, dates, read more, hits, tags, **Show Media Box**, icons, print, email).
 
 ## Categories
 
