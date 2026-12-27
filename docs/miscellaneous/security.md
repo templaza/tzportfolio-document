@@ -10,7 +10,7 @@ TZ Portfolio has a security policy (`SECURITY.md` in the [source repository](htt
 
 | Advisory | Problem | Affected | Fixed in |
 | --- | --- | --- | --- |
-| [December 25, 2026](./security-update-december-2026.md) | Unauthenticated SQL injection in the Date view (high), cross-site scripting and missing permission checks | TZ Portfolio 4.0.0–5.1.0, TZ Portfolio+ 2.7.5 and older | TZ Portfolio 5.1.1, TZ Portfolio+ 2.7.6 |
+| [December 25, 2026](./security-update-december-2026.md) | Unauthenticated SQL injection in the Date view (high), cross-site scripting, missing permission checks and restricted articles shown in full | TZ Portfolio 4.0.0–5.1.1, TZ Portfolio+ 2.7.6 and older | TZ Portfolio 5.1.2, TZ Portfolio+ 2.7.7 |
 | [CVE-2026-146801](./cve-2026-146801.md) | Unauthenticated SQL injection in the Portfolio and Search views (critical) | TZ Portfolio 4.0.0–4.1.2, TZ Portfolio+ 2.7.3 and older | TZ Portfolio 5.0.0, TZ Portfolio+ 2.7.5 |
 
 ## Report a vulnerability
@@ -22,4 +22,4 @@ Do not open a public issue or post in a public channel for a security problem. R
 - Keep TZ Portfolio, its add-ons and styles up to date (see [Updating](../getting-started/installation.md#updating)).
 - Use a supported Joomla and PHP version (see [Technical Requirements](../getting-started/technical-requirements.md)).
 - Take a backup before every update.
-- Uninstall TZ Portfolio+ after you migrate to TZ Portfolio 5. Its views can be reached by URL even when no menu item uses them. Until you migrate, keep TZ Portfolio+ on its latest version (2.7.6 or newer): it gets security fixes only.
+- Uninstall TZ Portfolio+ after you migrate to TZ Portfolio 5. Its views can be reached by URL even when no menu item uses them. Until you migrate, keep TZ Portfolio+ on its latest version (2.7.7 or newer): it gets security fixes only.
