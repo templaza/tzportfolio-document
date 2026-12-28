@@ -38,6 +38,10 @@ The edit screen has the tabs **Details**, **Metadata** and **Permissions**, and 
   - **About Author Options** – **Show About Author** and the author's **Gender**, **Email**, **Url** and **Description** (data from the [Profile add-on](../add-ons/user-profile.md)).
   - **Related Article** – **Related Article By** (*Category* or *Tag*), **Limit Related** (default 5), **Related Heading** and **Related Order**.
 
+:::note[Show Unauthorised Links]
+When **Show Unauthorised Links** is **Yes**, visitors without access to an article see only its intro text, and guests get a link to log in. In TZ Portfolio 5.1.1 and older they saw the full article, so update to 5.1.2 (see [Security](../miscellaneous/security-update-december-2026.md)). The option is **No** by default. An article can inherit it from its category.
+:::
+
 :::tip[Where display options live]
 TZ Portfolio stores article display options on **categories** (and lets each article override them), so one site can have categories that look completely different. Use **Inherit parameter options from category** to keep many categories in sync.
 :::
