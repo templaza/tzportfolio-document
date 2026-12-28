@@ -18,6 +18,10 @@ TZ Portfolio 5 runs on any server that meets the requirements of the Joomla vers
 The minimum PHP and database versions are also those required by Joomla 5 and 6 themselves: Joomla 6 needs PHP 8.3 or newer. Always check the [Joomla technical requirements](https://manual.joomla.org/docs/next/get-started/technical-requirements/) for the exact version you install.
 :::
 
+:::note[TZ Portfolio+ 2.7.x]
+The legacy TZ Portfolio+ 2.7.x line supports Joomla 4.x and 5.x on MySQL or MariaDB. See [Upgrading from Older Versions](./upgrading-from-older-versions.md).
+:::
+
 :::caution[opcache JIT on PHP 8.1 and 8.3]
 With opcache's **JIT** turned on, PHP 8.1 and 8.3 can crash on the site Portfolio view (PHP 8.4 is not affected). The JIT is off by default in PHP and on most hosts. If you turned it on (`opcache.jit` / `opcache.jit_buffer_size`), turn it off or use PHP 8.4. See [Troubleshooting](../miscellaneous/troubleshooting.md#the-portfolio-page-returns-an-empty-response-or-a-server-error).
 :::

@@ -37,6 +37,8 @@ Since TZ Portfolio 5.1.0 a keyword is looked for in the title, the article text,
 
 If you use Joomla's own search instead, see [Smart Search – TZ Portfolio](../add-ons/smart-search-plugin.md).
 
+In TZ Portfolio+ 2.7.7, the search page also works when no media types are selected in the options.
+
 ## Search from any page
 
 Place the [TZ Portfolio Filter module](../modules/tz-portfolio-filter.md) in a sidebar or header and point its **Set ItemID** to the Search menu item to send visitors to the results page.

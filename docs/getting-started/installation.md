@@ -67,14 +67,22 @@ If you override `default_infinite_scroll.php`, check it as described in [Overrid
 
 ### Updating TZ Portfolio+
 
-TZ Portfolio+ (the legacy line, Joomla 4 and 5) is in maintenance mode and only gets security fixes. To update it to 2.7.6 or newer:
+TZ Portfolio+ (the legacy line, Joomla 4 and 5) is in maintenance mode and only gets security fixes. To update it to 2.7.7 or newer:
 
 1. Take a full backup of your files and database.
 2. Install the TZ Portfolio+ package over your current version in **System → Install → Extensions**.
 3. Go through **every step of the setup wizard** that opens, until it says the installation is complete. The wizard copies the new files. If you leave it early, the old files stay on your site.
-4. In **System → Manage → Extensions**, check that **TZ Portfolio+** shows the new version.
+4. In **System → Manage → Extensions**, check that **TZ Portfolio+** shows **2.7.7**.
 
-There are no database changes: your content, add-ons and styles stay as they are. See [Security update: TZ Portfolio 5.1.1 and TZ Portfolio+ 2.7.6](../miscellaneous/security-update-december-2026.md) and plan your move to TZ Portfolio 5 with [Migrating from TZ Portfolio+](./migrating-from-tz-portfolio-plus.md).
+There are no database changes: your content, add-ons and styles stay as they are.
+
+:::warning[2.7.6 on Joomla 4 or Joomla 5.0 to 5.3]
+The setup wizard of 2.7.6 could not open on these Joomla versions, so the new files were not copied, even though **System → Manage → Extensions** shows 2.7.6. Install 2.7.7 over it and complete every step of the setup wizard.
+:::
+
+If a Joomla 5 site showed `Class "JEventDispatcher" not found` after an early build of 2.7.5, you no longer need to disable the system plugin first: the setup wizard of 2.7.7 opens again.
+
+See [Security update: TZ Portfolio 5.1.2 and TZ Portfolio+ 2.7.7](../miscellaneous/security-update-december-2026.md) and plan your move to TZ Portfolio 5 with [Migrating from TZ Portfolio+](./migrating-from-tz-portfolio-plus.md).
 
 ## Uninstalling
 

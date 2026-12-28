@@ -17,6 +17,17 @@ TZ Portfolio has a long history: **TZ Portfolio** (v1–v2, Joomla 2.5/3), **TZ 
 
 TZ Portfolio+ is a separate component. Install TZ Portfolio 5 next to it and copy your data with the **Migrate from TZ Portfolio+** screen. Follow [Migrating from TZ Portfolio+](./migrating-from-tz-portfolio-plus.md).
 
+## From TZ Portfolio+ 2.7.x to 2.7.7
+
+If you stay on TZ Portfolio+ for now, update it to 2.7.7:
+
+1. Take a full backup of your files and database.
+2. Install TZ Portfolio+ 2.7.7 over your current version in **System → Install → Extensions**.
+3. Go through **every step of the setup wizard**, until it says the installation is complete. This is also needed on 2.7.6 sites.
+4. In **System → Manage → Extensions**, check that **TZ Portfolio+** shows **2.7.7**.
+
+There are no database changes. See [Updating TZ Portfolio+](./installation.md#updating-tz-portfolio) and the [security update](../miscellaneous/security-update-december-2026.md).
+
 ## From TZ Portfolio 4
 
 TZ Portfolio 4 kept its data in the `#__tz_portfolio_plus_*` tables. TZ Portfolio 5 has its own `#__tz_portfolio_*` tables, so the data must be copied once after the update.

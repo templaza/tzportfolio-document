@@ -53,6 +53,10 @@ In the **Publishing** panel you find the standard publishing data (**Created**, 
 - **Project Link Information** – **Project Link** and **Project Link Title**, shown as a button on the article page when the *Project Link* block is placed in the Layout.
 - **Article View Options** – override the category's display settings for this article only, including **Related Article** settings (**Related Article By** category or tag, **Limit Related**, **Related Heading**, **Related Order**).
 
+### Restricted articles
+
+When **Show Unauthorised Links** is set to **Yes** (it is off by default), visitors without access to an article see only its intro text, in the article page, the AMP page and the feed. In TZ Portfolio+ 2.7.7 the link text is **Log in to read more**. See the [security update](../miscellaneous/security-update-december-2026.md).
+
 ## Approving front-end submissions
 
 When users submit articles from the front-end ([Create Article](../menu-items/my-articles-and-create-article.md)), their items wait for approval if they do not have the **Approve Article** permission. Reviewers can **Approve** or **Reject** them (with a reason that is sent back to the author) from the Articles list.
