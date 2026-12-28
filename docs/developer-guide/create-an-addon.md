@@ -242,7 +242,7 @@ The older locations (`views/<view>/tmpl/<layout>.xml` for menu items and `module
 </form>
 ```
 
-Add-on forms can use the field types `tzpadding` (responsive padding), `tzmargin` and `tzborderwidth` (border width). TZ Portfolio loads the form of an add-on by its full path, so two add-ons with the same name in different groups (for example the content and the media type *Video*) no longer get each other's form.
+Add-on forms can use the field types `tzpadding` (responsive padding), `tzmargin` (margin), `tzfont` (font), `tzgallery` (gallery manager) and `tzborderwidth` (border width). TZ Portfolio loads the form of an add-on by its full path, so two add-ons with the same name in different groups (for example the content and the media type *Video*) no longer get each other's form.
 
 ## Pages of an add-on
 
