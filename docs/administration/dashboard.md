@@ -60,11 +60,20 @@ The sidebar on the right is shown to users who can manage extensions in Joomla (
 
 The free version is fully featured but limited to **50 articles**. While no Pro license is active, every TZ Portfolio screen shows a *TZ Portfolio is Free version* notice with an **Active Now** button. To activate Pro:
 
-1. Get your token key from your account on [tzportfolio.com](https://tzportfolio.com).
-2. Click **Options** in the toolbar, enter it in **Token Key** on the **General** tab and click **Save & Close**.
+1. Add the domain of your site in the License Manager of your account on [tzportfolio.com](https://tzportfolio.com). A subdomain such as `demo.example.com` is a domain of its own, so add it separately.
+2. Click **Options** in the toolbar, enter your **Token Key** on the **General** tab and click **Save & Close**.
 3. Click **Active Now** in the notice. If your account has more than one license, choose the license for this site and click **Active**.
 
-The **License Info** card then appears in the Dashboard sidebar.
+The **License Info** card then appears in the Dashboard sidebar. Its **Delete** button removes the license from this site.
+
+If a key is refused, the message tells you why:
+
+- *This token key is not valid for TZ Portfolio, or its license has ended.* Check the key in **Options** and in your License Manager.
+- *The domain … is not registered for this license.* Add the domain in your License Manager and try again.
+
+:::note[Activation in TZ Portfolio 5.1.2 and older]
+In 5.1.2 and older, **Active Now** can answer *Unable to verify your license or your hosting provider has blocked outgoing connections*, because TZ Portfolio asked tzportfolio.com for an address that no longer exists. Update to 5.1.3 and try again. Your token key stays the same. In 5.1.3 the **Delete** button of the license card works again.
+:::
 
 :::note
 Since TZ Portfolio 5.0.1 the setup wizard no longer asks for a license. You activate Pro inside the component as described above, and an update no longer removes an activated license.

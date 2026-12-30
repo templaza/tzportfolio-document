@@ -68,3 +68,7 @@ Your server must be allowed to connect to `tzportfolio.com` over HTTPS and PHP n
 ### Where can I report a bug?
 
 Search the [issue tracker](https://github.com/templaza/tz_portfolio/issues) first, then open a new issue with your Joomla, PHP and TZ Portfolio versions, the steps to reproduce and any error message. See [Support](./support.md).
+
+## Active Now says it cannot verify your license
+
+If **Active Now** answers *Unable to verify your license or your hosting provider has blocked outgoing connections*, update to TZ Portfolio 5.1.3 or newer and try again. Also check that the domain of the site (a subdomain counts as its own domain) is added in your License Manager on tzportfolio.com. See [Free version and Pro license](../administration/dashboard.md#free-version-and-pro-license).

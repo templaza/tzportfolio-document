@@ -6,6 +6,8 @@ sidebar_position: 4
 
 **mod_tz_portfolio_filter** displays a search/filter form — keyword, category and custom fields — that sends visitors to the [Search](../menu-items/search.md) view.
 
+You can publish the module on any page, also on pages outside TZ Portfolio such as the home page. In 5.1.2 and older it caused an error 500 there. Update to 5.1.3 or newer.
+
 ## Search box
 
 | Option | Default | Description |
