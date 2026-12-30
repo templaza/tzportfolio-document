@@ -70,6 +70,21 @@ Several choices shown as checkboxes.
 | --- | --- |
 | **Number Columns** | Arrange the checkboxes in columns, or *No Column* (inline). |
 
+## More field types
+
+Install these add-ons from the [Add-on Library](../add-ons/addon-library.md) to get more types:
+
+| Type | Use it for |
+| --- | --- |
+| [**Date**](../add-ons/library/field-add-ons.md#date) | The day a project was finished, searchable by a period. |
+| [**File**](../add-ons/library/field-add-ons.md#file) | A brochure, a drawing or a data sheet. |
+| [**Image**](../add-ons/library/field-add-ons.md#image) | A logo, a certificate or a floor plan. |
+| [**Location**](../add-ons/library/field-add-ons.md#location) | An address with coordinates, also for the [Project Map](../modules/tz-portfolio-map.md). |
+| [**Number**](../add-ons/library/field-add-ons.md#number) | An area or a number of rooms, searchable by a range. |
+| [**Pricing**](../add-ons/library/pricing-field.md) | A price with a currency, searchable by a range. |
+| [**Related Project**](../add-ons/library/field-add-ons.md#related-project) | Links to other articles. |
+| [**URL**](../add-ons/library/field-add-ons.md#url) | A web, email or phone link. |
+
 ## Field image
 
 Each field (of any type) can have an **Image** — for example an icon for *Client* or *Location*. Enable **Show Image** in the field's options (and **Show Field's Image** in the category or menu item options) to display it next to the value.
