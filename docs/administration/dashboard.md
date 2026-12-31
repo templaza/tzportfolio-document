@@ -60,11 +60,11 @@ The sidebar on the right is shown to users who can manage extensions in Joomla (
 
 The free version is fully featured but limited to **50 articles**. While no Pro license is active, every TZ Portfolio screen shows a *TZ Portfolio is Free version* notice with an **Active Now** button. To activate Pro:
 
-1. Get your token key from your account on [tzportfolio.com](https://tzportfolio.com).
-2. Click **Options** in the toolbar, enter it in **Token Key** on the **General** tab and click **Save & Close**.
-3. Click **Active Now** in the notice. If your account has more than one license, choose the license for this site and click **Active**.
+1. Copy your license key from the **License Manager** of your account on [tzportfolio.com](https://tzportfolio.com), and check that the domain of your site is registered there.
+2. Click **Options** in the toolbar, paste it into **Token Key** on the **General** tab and click **Save & Close**.
+3. Click **Active Now** in the notice.
 
-The **License Info** card then appears in the Dashboard sidebar.
+The **License Info** card then appears in the Dashboard sidebar. See [Activate Your Pro License](../getting-started/activate-pro-license.md) for the steps with screenshots and for the error messages.
 
 :::note
 Since TZ Portfolio 5.0.1 the setup wizard no longer asks for a license. You activate Pro inside the component as described above, and an update no longer removes an activated license.

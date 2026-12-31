@@ -16,7 +16,7 @@ The configuration has the tabs **General**, **Portfolio**, **Date Articles Listi
 
 | Option | Default | Description |
 | --- | --- | --- |
-| **Token Key** | — | Your TZ Portfolio Pro token key, used to activate Pro and to download Pro add-ons and styles. |
+| **Token Key** | — | The license key of your TZ Portfolio Pro license, used to activate Pro. See [Activate Your Pro License](../getting-started/activate-pro-license.md). |
 | **Article Limit** | 10 | Number of articles per page/load in listings. |
 | **Introtext Limit** | — | Limits the length of the intro text shown in listings. Empty = no limit. |
 | **Use Filter First Letter** | No | Show an A–Z filter above the listing. A second click on the active letter clears the filter. |
