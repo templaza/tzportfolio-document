@@ -50,13 +50,13 @@ Saving the key does not activate the license yet. Continue with step 3.
 
 When the license is accepted, the message *Actived Pro version successfully.* appears, the notice is gone and the Dashboard sidebar shows the **License Info** card with a **Pro** badge.
 
-{/* TODO: screenshot of the License Info card on the Dashboard, with the license reference hidden */}
+![License Info card with the Pro badge on the TZ Portfolio Dashboard](/img/getting-started/license-info.png)
 
 The card shows:
 
 | Field | What it means |
 | --- | --- |
-| **License** | The reference of your license. |
+| **License** | Your license key. Hide it before you share a screenshot of the Dashboard. |
 | **Date Expiry** | The date until which you get downloads and updates. *Never* means that the license has no end date. |
 | **Support Valid** | The date until which you get support. |
 
