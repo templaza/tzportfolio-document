@@ -43,7 +43,7 @@ The wizard runs in four steps. Do not close the browser tab until it finishes.
    ![Step 4 – Completed](/img/getting-started/setup-completed.png)
 
 :::info[Free version limit]
-The free version is fully featured but limited to **50 articles**. A Pro license removes the limit. Since TZ Portfolio 5.0.1 the wizard no longer asks for a license: enter your **Token Key** in **Options** and click **Active Now** in the component. See [Free version and Pro license](../administration/dashboard.md#free-version-and-pro-license).
+The free version is fully featured but limited to **50 articles**. A Pro license removes the limit. Since TZ Portfolio 5.0.1 the wizard no longer asks for a license: enter your **Token Key** in **Options** and click **Active Now** in the component. See [Activate Your Pro License](./activate-pro-license.md).
 :::
 
 ## Check the installation
